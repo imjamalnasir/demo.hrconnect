@@ -463,25 +463,28 @@ SPOTLIGHT = {"type": "spotlight", "eyebrow": "Solutions", "title": "Made for eve
               "foot": "**4 entities** · one platform"}},
   ]}
 
+# Rotating hero slider (AI-powered HR first), shared by the home page and /home-slider/.
+HOME_SLIDER = {"type": "hero_slider", "interval": 6000, "slides": [
+    {"eyebrow": "AI-powered HR", "title": "The AI-powered HR app that **connects everything**",
+     "lead": "Records, payroll, leave and expenses share one set of data, and AI does the busywork: reading receipts, answering policy questions and guiding people through the app.",
+     "ctas": [("Book a demo", "/book-a-demo/"), ("Meet the AI assistant", P("ai"))],
+     "trust": ["Reads receipts", "Answers from your policies", "In-app help"], "visual": AI_HUB},
+    {"eyebrow": "Payroll", "title": "Monthly payroll, **approved and paid**",
+     "lead": "Loans, expenses, advances and final settlements are pulled into every run. Route it for approval, mark it paid and payslips go out automatically.",
+     "ctas": [("Explore payroll", P("payroll")), ("Book a demo", "/book-a-demo/")], "mock": M_PAYROLL},
+    {"eyebrow": "Leave management", "title": "Leave requests, **without the back-and-forth**",
+     "lead": "Employees see their balance before they ask. Managers approve from one list, working days are counted for you and unused leave carries over.",
+     "ctas": [("Explore leave", P("leave")), ("Book a demo", "/book-a-demo/")], "mock": M_LEAVE},
+    {"eyebrow": "Expenses & advances", "title": "Snap the receipt. **AI fills in the claim.**",
+     "lead": "AI reads the merchant, date and amount from each receipt. Approved claims and cash advances are paid through payroll, so finance has one process.",
+     "ctas": [("Explore expenses", P("expenses")), ("Book a demo", "/book-a-demo/")], "mock": M_EXPENSE},
+]}
+
 PAGES[""] = {"title": "HR Connect | HR, Payroll & Expense Software for Growing Companies",
   "desc": "HR Connect brings core HR, payroll, leave, expenses, loans and offboarding together in one simple platform, with AI built in.",
   "blocks": [
     # Rotating hero: AI slide first (its heading is the page's only <h1>), then one slide per key product.
-    {"type": "hero_slider", "interval": 6000, "slides": [
-        {"eyebrow": "AI-powered HR", "title": "The AI-powered HR app that **connects everything**",
-         "lead": "Records, payroll, leave and expenses share one set of data, and AI does the busywork: reading receipts, answering policy questions and guiding people through the app.",
-         "ctas": [("Book a demo", "/book-a-demo/"), ("Meet the AI assistant", P("ai"))],
-         "trust": ["Reads receipts", "Answers from your policies", "In-app help"], "visual": AI_HUB},
-        {"eyebrow": "Payroll", "title": "Monthly payroll, **approved and paid**",
-         "lead": "Loans, expenses, advances and final settlements are pulled into every run. Route it for approval, mark it paid and payslips go out automatically.",
-         "ctas": [("Explore payroll", P("payroll")), ("Book a demo", "/book-a-demo/")], "mock": M_PAYROLL},
-        {"eyebrow": "Leave management", "title": "Leave requests, **without the back-and-forth**",
-         "lead": "Employees see their balance before they ask. Managers approve from one list, working days are counted for you and unused leave carries over.",
-         "ctas": [("Explore leave", P("leave")), ("Book a demo", "/book-a-demo/")], "mock": M_LEAVE},
-        {"eyebrow": "Expenses & advances", "title": "Snap the receipt. **AI fills in the claim.**",
-         "lead": "AI reads the merchant, date and amount from each receipt. Approved claims and cash advances are paid through payroll, so finance has one process.",
-         "ctas": [("Explore expenses", P("expenses")), ("Book a demo", "/book-a-demo/")], "mock": M_EXPENSE},
-    ]},
+    HOME_SLIDER,
     # 60-second promo video (assets/js/promo-video.js), storyboard in research/video-storyboard.html.
     {"type": "video", "id": "video", "eyebrow": "See it in action", "title": "HRConnect.AI in 60 seconds",
      "lead": "Payroll, leave, expenses and the AI assistant, all working from one set of data.",
@@ -507,6 +510,11 @@ PAGES[""] = {"title": "HR Connect | HR, Payroll & Expense Software for Growing C
     CTA]}
 
 # ---------------------------------------------------------------- why HR Connect
+# Standalone copy of the home page hero slider.
+PAGES["home-slider"] = {"title": "Home Slider",
+  "desc": "The HR Connect home page slider: AI-powered HR, payroll, leave and expenses.",
+  "blocks": [HOME_SLIDER]}
+
 PAGES["why-hr-connect"] = {"title": "Why HR Connect", "desc": "Why growing companies choose HR Connect over spreadsheets and disconnected HR tools.",
   "blocks": [
     {"type": "hero", "eyebrow": "Why HR Connect", "title": "Stop stitching HR together **from spreadsheets**",
