@@ -1,0 +1,604 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Payroll Video Storyboard</title>
+<meta name="description" content="Storyboard for a 60-second HRConnect.AI Payroll promotional video. Internal page, not linked from the website.">
+<link rel="icon" href="../assets/img/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Sora:wght@700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --brand:#6C3845; --brand-deep:#4A2530; --brand-ink:#2E1820;
+  --brand-soft:#F6EEF0; --brand-tint:#D9C8CC;
+  --ink:#1B1620; --text:#3A3340; --muted:#6B6470;
+  --bg:#FBF8F9; --line:#ECE4E7; --ok:#0F8A5F; --ok-soft:#E5F6EF;
+  --c1:#6C3845; --c2:#B97A8A; --c3:#3F7A73; --c4:#C08A2E;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font:15px/1.55 Inter,system-ui,-apple-system,"Segoe UI",sans-serif;-webkit-font-smoothing:antialiased}
+.wrap{max-width:1240px;margin:0 auto;padding:0 24px}
+header.top{padding-top:56px;padding-bottom:8px}
+.eyebrow{display:inline-block;font-size:12px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--brand);background:var(--brand-soft);padding:5px 10px;border-radius:999px}
+h1{margin:14px 0 8px;font-size:clamp(30px,4.4vw,46px);line-height:1.1;letter-spacing:-.025em;color:var(--ink)}
+h2{margin:0 0 6px;font-size:24px;letter-spacing:-.02em;color:var(--ink)}
+.lead{max-width:760px;color:var(--muted);font-size:16px;margin:0}
+.btn{font:inherit;font-size:14px;font-weight:600;text-decoration:none;padding:10px 16px;border-radius:999px;border:1px solid var(--line);background:#fff;color:var(--ink);cursor:pointer;display:inline-flex;align-items:center;gap:8px;white-space:nowrap}
+.btn:hover{border-color:var(--brand-tint);background:var(--brand-soft)}
+.btn.primary{background:var(--brand);border-color:var(--brand);color:#fff}
+.btn.primary:hover{background:var(--brand-deep)}
+.actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+
+.facts{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:28px}
+.fact{background:#fff;border:1px solid var(--line);border-radius:14px;padding:14px 16px}
+.fact small{display:block;font-size:12px;color:var(--muted)}
+.fact strong{display:block;font-size:20px;color:var(--ink);letter-spacing:-.01em;margin-top:2px}
+@media (max-width:760px){.facts{grid-template-columns:repeat(2,1fr)}}
+
+/* Timeline */
+.timeline{margin-top:28px;background:#fff;border:1px solid var(--line);border-radius:14px;padding:16px}
+.tl-bar{display:flex;height:40px;border-radius:10px;overflow:hidden;gap:2px}
+.tl-bar a{display:block;line-height:40px;text-align:center;color:#fff;font-size:12.5px;font-weight:600;text-decoration:none;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;padding:0 6px}
+.tl-bar .sm{display:none}
+@media (max-width:560px){.tl-bar a{font-size:10.5px;padding:0 3px}.tl-bar .lg{display:none}.tl-bar .sm{display:inline}}
+.tl-scenes{display:flex;gap:2px;margin-top:6px}
+.tl-scenes a{height:8px;border-radius:3px;background:var(--line)}
+.tl-scenes a:hover{background:var(--brand-tint)}
+.tl-ticks{display:flex;justify-content:space-between;font-size:11.5px;color:var(--muted);margin-top:6px;font-variant-numeric:tabular-nums}
+
+/* Chapters & scenes */
+.chapter{padding-top:48px}
+.ch-head{display:flex;align-items:center;gap:12px;margin-bottom:4px}
+.ch-dot{width:12px;height:12px;border-radius:4px;flex:none}
+.ch-time{font-size:13px;font-weight:600;color:var(--muted);font-variant-numeric:tabular-nums}
+.ch-sub{color:var(--muted);margin:0 0 18px}
+.scene{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:24px;background:#fff;border:1px solid var(--line);border-radius:18px;padding:18px;margin-bottom:16px;scroll-margin-top:16px}
+@media (max-width:900px){.scene{grid-template-columns:1fr}}
+.frame{position:relative;width:100%;aspect-ratio:16/9;overflow:hidden;border-radius:12px;background:#eee}
+.frame .art{position:absolute;left:0;top:0;width:960px;height:540px;transform-origin:0 0;transform:scale(var(--s,1));overflow:hidden}
+.frame-tag{position:absolute;left:10px;top:10px;z-index:2;font-size:11px;font-weight:700;letter-spacing:.04em;background:rgba(0,0,0,.55);color:#fff;border-radius:6px;padding:3px 7px;font-variant-numeric:tabular-nums}
+.sc-top{display:flex;align-items:baseline;justify-content:space-between;gap:12px}
+.sc-num{font-size:12px;font-weight:700;color:var(--brand);letter-spacing:.06em;text-transform:uppercase}
+.sc-time{font-size:13px;font-weight:600;color:var(--muted);font-variant-numeric:tabular-nums}
+.scene h3{margin:4px 0 12px;font-size:20px;letter-spacing:-.015em;color:var(--ink)}
+.rows{display:grid;gap:10px}
+.row{display:grid;grid-template-columns:104px 1fr;gap:10px;font-size:14px}
+.row dt{font-size:11.5px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);padding-top:2px}
+.row dd{margin:0;color:var(--text)}
+.row.vo dd{font-size:15.5px;color:var(--ink);font-weight:500;border-left:3px solid var(--brand-tint);padding-left:10px}
+.row.ost dd{font-weight:700;color:var(--brand)}
+@media (max-width:480px){.row{grid-template-columns:1fr;gap:2px}}
+
+/* Extras */
+.panel{background:#fff;border:1px solid var(--line);border-radius:18px;padding:22px;margin-top:16px}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+@media (max-width:860px){.grid2{grid-template-columns:1fr}}
+.script{white-space:pre-wrap;font:15px/1.7 Inter,system-ui,sans-serif;color:var(--ink);margin:12px 0 14px;background:var(--bg);border-radius:12px;padding:16px}
+.notes{margin:8px 0 0;padding-left:18px}
+.notes li{margin:6px 0}
+.cut{display:flex;flex-wrap:wrap;gap:6px;margin:10px 0}
+.cut span{font-size:12.5px;font-weight:600;padding:4px 10px;border-radius:999px;background:var(--brand-soft);color:var(--brand-deep)}
+footer{padding:28px 0 48px;color:var(--muted);font-size:13px;border-top:1px solid var(--line);margin-top:56px}
+@media (max-width:560px){.wrap{padding:0 16px}}
+
+/* Animatic player */
+.player{position:fixed;inset:0;z-index:50;background:rgba(18,10,14,.92);display:none;flex-direction:column;align-items:center;justify-content:center;padding:20px}
+.player.open{display:flex}
+.p-stage{position:relative;width:min(100%,calc((100vh - 170px) * 16 / 9));aspect-ratio:16/9;border-radius:12px;overflow:hidden;background:#000}
+.p-stage .art{position:absolute;left:0;top:0;width:960px;height:540px;transform-origin:0 0;transform:scale(var(--s,1));overflow:hidden;animation:fadeIn .35s ease}
+@keyframes fadeIn{from{opacity:0}to{opacity:1}}
+.p-cap{position:absolute;left:50%;bottom:5%;transform:translateX(-50%);max-width:86%;text-align:center;background:rgba(0,0,0,.72);color:#fff;font-size:clamp(13px,1.8vw,20px);font-weight:500;line-height:1.35;padding:8px 14px;border-radius:8px;z-index:3}
+.p-bar{width:min(100%,calc((100vh - 170px) * 16 / 9));height:5px;background:rgba(255,255,255,.18);border-radius:999px;margin-top:14px;overflow:hidden}
+.p-bar span{display:block;height:100%;width:0;background:#fff}
+.p-ctrl{display:flex;align-items:center;gap:10px;margin-top:12px;color:#fff;font-size:14px;font-variant-numeric:tabular-nums}
+.p-ctrl .btn{background:rgba(255,255,255,.1);border-color:rgba(255,255,255,.25);color:#fff}
+.p-ctrl .btn:hover{background:rgba(255,255,255,.2)}
+
+/* ===== Frame artwork (960 × 540, real pixels) ===== */
+.art{font-family:Inter,system-ui,sans-serif;color:#fff;-webkit-font-smoothing:antialiased}
+.art *{box-sizing:border-box}
+.art b{font-weight:inherit;color:var(--hl,#D9C8CC)}
+.bg-dark{background:radial-gradient(700px 480px at 85% 0%,rgba(185,122,138,.45),transparent 60%),linear-gradient(140deg,#4A2530,#2E1820)}
+.bg-soft{background:radial-gradient(700px 480px at 90% 0%,#F1E2E6,transparent 60%),linear-gradient(180deg,#fff,#FBF8F9);color:#1B1620}
+.card{background:#fff;color:#1B1620;border-radius:20px;box-shadow:0 24px 60px -18px rgba(46,24,32,.35),0 0 0 1px rgba(46,24,32,.06)}
+.kpi{background:#FBF8F9;border-radius:12px;padding:10px 14px}
+.kpi small{display:block;font-size:12px;color:#6B6470}
+.kpi strong{display:block;font-size:21px;font-weight:800;letter-spacing:-.02em}
+.li{display:flex;align-items:center;gap:12px;padding:10px 0;border-top:1px solid #ECE4E7}
+.av{width:34px;height:34px;border-radius:50%;background:#F6EEF0;color:#6C3845;display:grid;place-items:center;font-size:12.5px;font-weight:700;flex:none}
+.pill{font-size:11.5px;font-weight:700;border-radius:999px;padding:4px 10px;white-space:nowrap}
+.ok{color:#0F8A5F;background:#E5F6EF}
+.pend{color:#9A5B00;background:#FFF4E2}
+.soft{color:#6C3845;background:#F6EEF0}
+.ey{font-weight:700;letter-spacing:.14em;text-transform:uppercase}
+.ico{display:inline-grid;place-items:center;flex:none}
+.ico svg{width:56%;height:56%;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.callout{position:absolute;font-size:13px;font-weight:700;background:#1B1620;color:#fff;border-radius:999px;padding:7px 13px;box-shadow:0 8px 20px rgba(0,0,0,.25)}
+.field{background:#FBF8F9;border:1px solid #ECE4E7;border-radius:10px;padding:8px 12px}
+.field small{display:block;font-size:11px;color:#6B6470}
+.field strong{display:block;font-size:15px;font-weight:700}
+</style>
+</head>
+<body>
+<header class="top wrap">
+  <span class="eyebrow">Internal · not linked from the site</span>
+  <h1>Payroll promo video storyboard</h1>
+  <p class="lead">A suggested 60-second video for the Payroll product page, in four parts: the month-end problem, how a payroll run works in HRConnect.AI, getting paid with payslips in any currency, and a call to book a demo. Each scene has a rough frame, the voiceover, the on-screen text and notes for the animator. Press "Play animatic" to watch the frames in sequence with the voiceover as subtitles.</p>
+  <div class="actions">
+    <button class="btn primary" id="play">▶ Play animatic</button>
+    <a class="btn" href="#script">Full script</a>
+    <a class="btn" href="#cutdowns">30s and 15s versions</a>
+    <a class="btn" href="#production">Production notes</a>
+  </div>
+  <div class="facts">
+    <div class="fact"><small>Length</small><strong>60 seconds</strong></div>
+    <div class="fact"><small>Scenes</small><strong id="f-scenes">11</strong></div>
+    <div class="fact"><small>Voiceover</small><strong id="f-words">0 words</strong></div>
+    <div class="fact"><small>Master format</small><strong>16:9 · 1920×1080</strong></div>
+  </div>
+  <div class="timeline" aria-label="Timeline">
+    <div class="tl-bar" id="tl-bar"></div>
+    <div class="tl-scenes" id="tl-scenes"></div>
+    <div class="tl-ticks"><span>0:00</span><span>0:15</span><span>0:30</span><span>0:45</span><span>1:00</span></div>
+  </div>
+</header>
+
+<main class="wrap" id="board"></main>
+
+<section class="wrap" id="script" style="padding-top:56px">
+  <h2>Full voiceover script</h2>
+  <p class="lead">About 130 words, a relaxed pace for 60 seconds that leaves the end card room to breathe.</p>
+  <div class="panel">
+    <div class="script" id="script-text"></div>
+    <button class="btn" id="copy-script">Copy script</button>
+  </div>
+</section>
+
+<section class="wrap" id="cutdowns" style="padding-top:56px">
+  <h2>Shorter versions</h2>
+  <p class="lead">Cut from the same footage, so they need no extra animation.</p>
+  <div class="grid2">
+    <div class="panel">
+      <h3 style="margin:0;color:var(--ink)">30 seconds · LinkedIn and paid social</h3>
+      <div class="cut"><span>01 Problem · 3s</span><span>02 Promise · 4s</span><span>05 One run · 5s</span><span>07 Approval · 5s</span><span>08 Pay · 5s</span><span>11 End card · 8s</span></div>
+      <p style="margin:0;color:var(--muted)">Drop setup, create-the-run, review and currencies. Put "Book a 30-minute demo" on the end card and hold it longer.</p>
+    </div>
+    <div class="panel">
+      <h3 style="margin:0;color:var(--ink)">15 seconds · stories and pre-roll</h3>
+      <div class="cut"><span>02 Promise · 4s</span><span>05 One run · 5s</span><span>11 End card · 6s</span></div>
+      <p style="margin:0;color:var(--muted)">One idea: everything due that month lands in one approved run. VO: "Loans, expenses and final pay, in one approved payroll run."</p>
+    </div>
+  </div>
+</section>
+
+<section class="wrap" id="production" style="padding-top:56px">
+  <h2>Production notes</h2>
+  <div class="grid2">
+    <div class="panel">
+      <h3 style="margin:0;color:var(--ink)">Look and sound</h3>
+      <ul class="notes">
+        <li><b>Colours:</b> plum #6C3845, deep plum #2E1820, soft pink #F6EEF0. Green #0F8A5F only for "Approved" and "Paid" states, amber only for "Pending approval".</li>
+        <li><b>Type:</b> Inter, bold for headlines, with the second half of each headline in the soft pink tint (or plum on light frames).</li>
+        <li><b>Motion:</b> smooth, short eases (300–500 ms). Cards slide up 24px and fade in; rows appear one after another; numbers count up rather than snapping.</li>
+        <li><b>Music:</b> same track family as the main promo, about 100–110 BPM. It builds through "How it works" and resolves on the end card.</li>
+        <li><b>Voiceover:</b> warm, confident and unhurried. One voice, no jargon, no "seamless" or "revolutionary".</li>
+        <li><b>Sound effects:</b> soft clicks on approvals, a light tick per row as the run calculates, a paper "slide" for the payslip. Keep them subtle.</li>
+      </ul>
+    </div>
+    <div class="panel">
+      <h3 style="margin:0;color:var(--ink)">Accuracy and delivery</h3>
+      <ul class="notes">
+        <li><b>Claims to avoid:</b> HRConnect.AI does not calculate or file payroll taxes, and it does not send payments. It produces a bank payment file. Never show a "Send payment" button or say "we pay your team".</li>
+        <li><b>Pay frequency:</b> monthly only. Don't show weekly, biweekly or semimonthly schedules.</li>
+        <li><b>Sample data:</b> names and figures match the Payroll page (October 2026, 48 employees, $398,400 gross, $301,250 net).</li>
+        <li><b>Master:</b> 16:9, 1920×1080, for the Payroll page, YouTube and demos. Keep key UI inside the centre square for a 1:1 LinkedIn crop.</li>
+        <li><b>Stories and Reels:</b> 9:16 (1080×1920) for the 15-second cut.</li>
+        <li><b>Captions:</b> burn them in. Most social video plays muted.</li>
+        <li><b>End card:</b> hold for at least 3 seconds with hrconnect.ai/product/payroll and the demo button.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<footer class="wrap">Internal planning page. It is blocked in robots.txt, marked noindex, and nothing on the site links to it. See also the <a href="video-storyboard.html" style="color:var(--brand)">main promo storyboard</a>.</footer>
+
+<div class="player" id="player" role="dialog" aria-modal="true" aria-label="Animatic player">
+  <div class="p-stage" id="p-stage"><div class="p-cap" id="p-cap"></div></div>
+  <div class="p-bar"><span id="p-prog"></span></div>
+  <div class="p-ctrl">
+    <button class="btn" id="p-prev" aria-label="Previous scene">◀</button>
+    <button class="btn" id="p-pause">Pause</button>
+    <button class="btn" id="p-next" aria-label="Next scene">▶</button>
+    <span id="p-time">0:00 / 1:00</span>
+    <button class="btn" id="p-close">Close</button>
+  </div>
+</div>
+
+<script>
+/* ---------- Small helpers ---------- */
+const P = {
+  users: '<path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/>',
+  pay: '<rect x="2" y="6" width="20" height="12" rx="2"/><circle cx="12" cy="12" r="2.5"/><path d="M6 12h.01M18 12h.01"/>',
+  cal: '<rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/>',
+  receipt: '<path d="M4 2v20l2-1 2 1 2-1 2 1 2-1 2 1 2-1 2 1V2l-2 1-2-1-2 1-2-1-2 1-2-1-2 1Z"/><path d="M8 8h8M8 12h8M8 16h5"/>',
+  wallet: '<path d="M21 12V7H5a2 2 0 0 1 0-4h14v4"/><path d="M3 5v14a2 2 0 0 0 2 2h16v-5"/><path d="M18 12a2 2 0 0 0 0 4h4v-4Z"/>',
+  cash: '<rect x="2" y="6" width="20" height="12" rx="2"/><path d="M12 9v6M9.5 10.5h3.5a1.5 1.5 0 0 1 0 3H11"/>',
+  file: '<path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M16 13H8M16 17H8M10 9H8"/>',
+  exit: '<path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4M16 17l5-5-5-5M21 12H9"/>',
+  layers: '<path d="m12 2 10 5-10 5L2 7Z"/><path d="m2 17 10 5 10-5M2 12l10 5 10-5"/>',
+  refresh: '<path d="M21 12a9 9 0 1 1-3-6.7L21 8"/><path d="M21 3v5h-5"/>',
+  shield: '<circle cx="12" cy="12" r="10"/><path d="m9 12 2 2 4-4"/>',
+  download: '<path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4M7 10l5 5 5-5M12 15V3"/>',
+  globe: '<circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15 15 0 0 1 0 20M12 2a15 15 0 0 0 0 20"/>',
+  chart: '<path d="M3 3v18h18"/><path d="M18 17V9M13 17V5M8 17v-3"/>',
+  check: '<path d="M20 6 9 17l-5-5"/>',
+  arrow: '<path d="M5 12h14M12 5l7 7-7 7"/>',
+  mail: '<rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/>',
+  sheet: '<rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18M3 15h18M9 3v18"/>'
+};
+const ico = (k, size, bg, fg, r) => `<span class="ico" style="width:${size}px;height:${size}px;border-radius:${r ?? Math.round(size * .28)}px;background:${bg};color:${fg}"><svg viewBox="0 0 24 24">${P[k]}</svg></span>`;
+const mark = (size, onDark) => `<svg viewBox="0 0 48 48" width="${size}" height="${size}" style="flex:none"><rect width="48" height="48" rx="13" fill="${onDark ? '#fff' : '#6C3845'}"/><path d="M14 13V35M34 13V35M14 24H34" fill="none" stroke="${onDark ? '#6C3845' : '#fff'}" stroke-width="2.4" stroke-linecap="round"/><circle cx="14" cy="13" r="3.4" fill="${onDark ? '#6C3845' : '#fff'}"/><circle cx="14" cy="35" r="3.4" fill="${onDark ? '#6C3845' : '#fff'}"/><circle cx="34" cy="13" r="3.4" fill="${onDark ? '#6C3845' : '#fff'}"/><circle cx="34" cy="35" r="3.4" fill="${onDark ? '#6C3845' : '#fff'}"/><circle cx="24" cy="24" r="4.4" fill="${onDark ? '#B97A8A' : '#D9C8CC'}"/></svg>`;
+const brand = (size, onDark) => `<span style="display:inline-flex;align-items:center;gap:${size * .45}px;font-size:${size}px;font-weight:700;letter-spacing:-.02em;line-height:1;color:${onDark ? '#fff' : '#1B1620'}">${mark(size * 1.45, onDark)}<span style="font-family:Sora,Inter,sans-serif">HRConnect<span style="color:${onDark ? '#D9C8CC' : '#6C3845'}">.AI</span></span></span>`;
+const W = 'rgba(255,255,255,';
+const corner = (onDark) => `<div style="position:absolute;right:28px;top:24px;opacity:.9">${brand(15, onDark)}</div>`;
+const caption = (ey, title, onDark) => `<div style="position:absolute;left:56px;top:52px;width:300px">
+  <div class="ey" style="font-size:13px;color:${onDark ? '#D9C8CC' : '#6C3845'}">${ey}</div>
+  <div style="--hl:${onDark ? '#D9C8CC' : '#6C3845'};margin-top:12px;font-size:38px;font-weight:800;line-height:1.06;letter-spacing:-.035em;color:${onDark ? '#fff' : '#1B1620'}">${title}</div></div>`;
+const row = (i, n, d, v, pill) => `<div class="li"><span class="av">${i}</span><div style="flex:1;min-width:0"><div style="font-size:15px;font-weight:700">${n}</div><div style="font-size:12.5px;color:#6B6470">${d}</div></div>${v ? `<div style="font-size:15px;font-weight:700">${v}</div>` : ''}${pill || ''}</div>`;
+const stepNum = (n, state) => `<span style="width:24px;height:24px;border-radius:50%;display:grid;place-items:center;font-size:12px;font-weight:800;flex:none;${state === 'done' ? 'background:#0F8A5F;color:#fff' : state === 'on' ? 'background:#6C3845;color:#fff' : 'background:#ECE4E7;color:#6B6470'}">${state === 'done' ? '✓' : n}</span>`;
+
+/* ---------- Frames (960 × 540) ---------- */
+const F = {
+hook: `<div class="art" style="background:#EFEAEC;color:#1B1620">
+  ${[['sheet', 'Payroll_Oct_FINAL_v4.xlsx', 60, 50, -5, '#0F8A5F'], ['mail', 'Re: Re: loan deduction for Chris?', 480, 36, 4, '#3B6FB6'], ['sheet', 'Expenses_to_add_OCT.xlsx', 110, 262, 3, '#0F8A5F'], ['file', 'Payslip_template_OLD.docx', 560, 246, -4, '#3B6FB6']].map(([k, t, x, y, r, c]) => `
+  <div class="card" style="position:absolute;left:${x}px;top:${y}px;width:340px;transform:rotate(${r}deg);border-radius:12px;overflow:hidden">
+    <div style="display:flex;align-items:center;gap:8px;padding:10px 12px;background:#F4F1F2;border-bottom:1px solid #E5DFE1;font-size:13px;font-weight:600">${ico(k, 22, c, '#fff', 6)}${t}</div>
+    <div style="padding:12px;display:grid;gap:7px">${[90, 70, 82, 55].map(w => `<span style="display:block;height:9px;width:${w}%;background:#ECE6E8;border-radius:4px"></span>`).join('')}</div>
+  </div>`).join('')}
+  <div style="position:absolute;left:392px;top:196px;width:190px;transform:rotate(-6deg);background:#FFE58A;color:#5B4A00;font-size:16px;font-weight:700;line-height:1.3;padding:16px;box-shadow:0 10px 24px rgba(0,0,0,.18)">Did Ashley start on the 12th or the 15th??</div>
+  <div style="position:absolute;left:0;right:0;bottom:0;padding:22px 56px;background:linear-gradient(0deg,rgba(27,22,32,.88),rgba(27,22,32,0));color:#fff;font-size:34px;font-weight:800;letter-spacing:-.03em">Payroll week. Again.</div>
+</div>`,
+
+promise: `<div class="art bg-dark">
+  <div style="position:absolute;left:64px;top:56px">${brand(22, true)}</div>
+  <div style="position:absolute;left:64px;top:150px;width:800px">
+    <div class="ey" style="font-size:15px;color:#D9C8CC;display:flex;align-items:center;gap:10px">${ico('pay', 30, W + '.12)', '#fff', 8)}Payroll</div>
+    <div style="margin-top:18px;font-size:66px;font-weight:800;line-height:1.02;letter-spacing:-.04em">Monthly payroll, <b>approved and paid</b></div>
+    <div style="margin-top:18px;font-size:24px;color:${W}.72)">without the spreadsheet.</div>
+  </div>
+  <div class="callout" style="left:640px;top:440px;background:#fff;color:#2E1820">Spreadsheets from scene 1 fold away</div>
+</div>`,
+
+setup: `<div class="art bg-soft">
+  ${caption('Set up once', 'Your pay rules, <b>set up once</b>', false)}${corner(false)}
+  <div class="card" style="position:absolute;left:390px;top:70px;width:520px;padding:22px 24px">
+    <div style="font-size:17px;font-weight:700">Payroll setup wizard</div>
+    <div style="margin-top:12px;display:flex;align-items:center;gap:8px;font-size:12.5px;font-weight:600;color:#6B6470">
+      ${stepNum(1, 'done')}Country &amp; currency<span style="flex:1;height:2px;background:#ECE4E7"></span>${stepNum(2, 'on')}<span style="color:#1B1620">Earnings &amp; deductions</span><span style="flex:1;height:2px;background:#ECE4E7"></span>${stepNum(3)}Leave &amp; final pay
+    </div>
+    <div style="margin-top:14px;display:grid;grid-template-columns:1fr 1fr;gap:10px">
+      <div class="field"><small>Country</small><strong>United States</strong></div><div class="field"><small>Currency</small><strong>USD · $</strong></div>
+    </div>
+    <div style="margin-top:8px">
+      ${[['Base salary', 'Earning', 'ok'], ['Housing allowance', 'Earning', 'ok'], ['Performance bonus', 'Earning', 'ok'], ['Benefits deduction', 'Deduction', 'soft']].map(([n, t, c]) => `
+      <div class="li" style="padding:9px 0"><span style="flex:1;font-size:15px;font-weight:700">${n}</span><span class="pill ${c}">${t}</span></div>`).join('')}
+    </div>
+    <div style="margin-top:6px;border:1.5px dashed #D9C8CC;border-radius:10px;padding:9px;text-align:center;font-size:13.5px;font-weight:700;color:#6C3845">+ Add component</div>
+  </div>
+  <div class="callout" style="left:96px;top:300px">Any earning or deduction</div>
+  <div class="callout" style="left:150px;top:350px;background:#6C3845">Leave and final pay rules too</div>
+</div>`,
+
+run: `<div class="art bg-soft">
+  ${caption('Create the run', 'Pick the month. <b>Everyone is calculated.</b>', false)}${corner(false)}
+  <div class="card" style="position:absolute;left:390px;top:70px;width:520px;padding:22px 24px">
+    <div style="font-size:17px;font-weight:700">New payroll run</div>
+    <div style="margin-top:14px;display:grid;grid-template-columns:1fr 1fr auto;gap:10px;align-items:end">
+      <div class="field"><small>Payroll setup</small><strong>US payroll · USD</strong></div>
+      <div class="field"><small>Month</small><strong>October 2026</strong></div>
+      <span style="background:#6C3845;color:#fff;border-radius:10px;padding:12px 16px;font-size:14px;font-weight:700">Create run</span>
+    </div>
+    <div style="margin-top:18px;display:flex;justify-content:space-between;font-size:13px;font-weight:600;color:#6B6470"><span>Calculating employees…</span><span style="color:#0F8A5F">48 of 48 done</span></div>
+    <div style="margin-top:6px;height:8px;border-radius:999px;background:#ECE4E7;overflow:hidden"><span style="display:block;height:100%;width:100%;background:linear-gradient(90deg,#B97A8A,#6C3845)"></span></div>
+    <div style="margin-top:16px;display:grid;grid-template-columns:repeat(3,1fr);gap:10px">
+      <div class="kpi"><small>Employees</small><strong>48</strong></div><div class="kpi"><small>Gross pay</small><strong>$398,400</strong></div><div class="kpi"><small>Net pay</small><strong>$301,250</strong></div>
+    </div>
+    <div style="margin-top:14px;display:flex;align-items:center;gap:8px"><span class="pill soft">Status: Open</span><span style="font-size:12.5px;color:#6B6470">Recalculate as often as you like</span></div>
+  </div>
+  <div class="callout" style="left:96px;top:320px">Numbers count up as rows calculate</div>
+</div>`,
+
+included: `<div class="art bg-dark">
+  ${caption('Loans · expenses · final pay', 'Everything due, <b>in one run</b>', true)}${corner(true)}
+  <svg style="position:absolute;left:0;top:0" width="960" height="540">
+    ${[[170, 300], [170, 360], [170, 420], [170, 480]].map(([x, y]) => `<path d="M${x + 180} ${y} C ${x + 260} ${y}, 440 300, 520 ${280 + (y - 300) / 3}" fill="none" stroke="rgba(255,255,255,.3)" stroke-width="2" stroke-dasharray="6 6"/>`).join('')}
+  </svg>
+  ${[['wallet', 'Loan installment', '−$450'], ['receipt', 'Approved expense', '+$86.40'], ['cash', 'Cash advance', '−$300'], ['exit', 'Final settlement', '1 leaver']].map(([k, t, v], i) => `
+  <div style="position:absolute;left:56px;top:${278 + i * 60}px;width:300px;display:flex;align-items:center;gap:10px;background:${W}.1);border:1px solid ${W}.2);border-radius:14px;padding:8px 12px">${ico(k, 28, '#fff', '#6C3845', 8)}<span style="flex:1;font-size:14px;font-weight:700">${t}</span><span style="font-size:13.5px;font-weight:700;color:#D9C8CC">${v}</span></div>`).join('')}
+  <div class="card" style="position:absolute;left:520px;top:90px;width:390px;padding:20px 22px">
+    <div style="display:flex;justify-content:space-between;align-items:center"><div style="font-size:16px;font-weight:700">October run</div><span class="pill soft">Auto-included</span></div>
+    ${row('CN', 'Chris Nguyen', 'Loan installment deducted', '$6,150')}
+    ${row('JL', 'Jordan Lee', 'Expense claim reimbursed', '$5,286')}
+    ${row('MB', 'Michael Brooks', 'Cash advance recovered', '$4,900')}
+    ${row('RP', 'Ryan Patel', 'Final settlement · last day Oct 31', '$7,340')}
+  </div>
+</div>`,
+
+review: `<div class="art bg-soft">
+  ${caption('Review and adjust', 'Recalculate. <b>See exactly what changed.</b>', false)}${corner(false)}
+  <div class="card" style="position:absolute;left:390px;top:62px;width:520px;padding:22px 24px">
+    <div style="display:flex;justify-content:space-between;align-items:center"><div style="font-size:17px;font-weight:700">Payroll run · October 2026</div><span style="display:inline-flex;align-items:center;gap:6px;border:1.5px solid #6C3845;color:#6C3845;border-radius:999px;padding:6px 12px;font-size:13px;font-weight:700">${ico('refresh', 18, 'transparent', '#6C3845', 4)}Recalculate</span></div>
+    <div style="margin-top:6px">
+      ${row('AM', 'Ashley Martinez', 'Joined Oct 12 · paid for 20 of 31 days', '$3,980', '<span class="pill soft">Pro-rated</span>')}
+      ${row('DK', 'David Kim', 'Sales · commission one-off added', '$8,450', '<span class="pill pend">+$1,200</span>')}
+      ${row('SM', 'Sarah Mitchell', 'Finance · base salary + bonus', '$9,200', '')}
+    </div>
+    <div style="margin-top:12px;background:#FFF8EC;border:1px solid #F3DDB5;border-radius:12px;padding:12px 14px">
+      <div style="font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:#9A5B00">What changed since last calculation</div>
+      <div style="margin-top:4px;font-size:15px;font-weight:700">1 employee updated · Net pay +$1,200</div>
+    </div>
+  </div>
+  <div class="callout" style="left:96px;top:320px">New joiners pro-rated automatically</div>
+  <div class="callout" style="left:150px;top:370px;background:#6C3845">Diff shown before submitting</div>
+</div>`,
+
+approval: `<div class="art bg-soft">
+  ${caption('Approval flow', 'Nothing is paid <b>until it\'s approved</b>', false)}${corner(false)}
+  <div style="position:absolute;left:390px;top:72px;width:520px;display:flex;align-items:center;gap:8px;font-size:13px;font-weight:700;color:#6B6470">
+    ${[['Open', 'done'], ['Pending approval', 'done'], ['Approved', 'on'], ['Paid', '']].map(([t, s], i) => `${i ? '<span style="flex:1;height:2px;background:#D9C8CC"></span>' : ''}<span style="display:inline-flex;align-items:center;gap:6px;white-space:nowrap;color:${s ? '#1B1620' : '#6B6470'}">${stepNum(i + 1, s)}${t}</span>`).join('')}
+  </div>
+  <div class="card" style="position:absolute;left:390px;top:120px;width:520px;padding:22px 24px">
+    <div style="font-size:13px;color:#6B6470;font-weight:600">Approve payroll run</div>
+    <div style="margin-top:2px;font-size:20px;font-weight:800;letter-spacing:-.02em">October 2026 · US payroll</div>
+    <div style="margin-top:14px;display:grid;grid-template-columns:repeat(3,1fr);gap:10px">
+      <div class="kpi"><small>Employees</small><strong>48</strong></div><div class="kpi"><small>Gross pay</small><strong>$398,400</strong></div><div class="kpi"><small>Net pay</small><strong>$301,250</strong></div>
+    </div>
+    <div style="margin-top:16px;display:grid;grid-template-columns:1fr 1fr;gap:10px">
+      <span style="text-align:center;background:#0F8A5F;color:#fff;border-radius:999px;padding:12px;font-size:15px;font-weight:700">✓ Approve</span>
+      <span style="text-align:center;background:#fff;border:1.5px solid #ECE4E7;color:#1B1620;border-radius:999px;padding:12px;font-size:15px;font-weight:700">Reject with reason</span>
+    </div>
+    <div style="margin-top:14px;display:flex;align-items:center;gap:8px;font-size:13px;color:#6B6470">${ico('shield', 22, '#E5F6EF', '#0F8A5F', 6)}Approved by Emily Carter · Oct 30, 4:12 PM</div>
+  </div>
+  <div class="callout" style="left:96px;top:330px">Rejections go back for editing</div>
+</div>`,
+
+pay: `<div class="art bg-dark">
+  ${caption('Pay and issue payslips', 'Bank file out. <b>Payslips in.</b>', true)}${corner(true)}
+  <div class="card" style="position:absolute;left:56px;top:300px;width:300px;padding:16px 18px">
+    <div style="display:flex;align-items:center;gap:10px">${ico('sheet', 36, '#E5F6EF', '#0F8A5F', 9)}<div style="flex:1;min-width:0"><div style="font-size:14px;font-weight:700">Bank_advice_Oct_2026</div><div style="font-size:12px;color:#6B6470">48 employees · $301,250</div></div></div>
+    <div style="margin-top:12px;display:flex;gap:8px"><span class="pill soft" style="font-size:12.5px;padding:6px 12px">CSV</span><span class="pill" style="background:#6C3845;color:#fff;font-size:12.5px;padding:6px 12px;display:inline-flex;gap:6px;align-items:center">XLSX ↓</span></div>
+  </div>
+  <div style="position:absolute;left:400px;top:52px;width:220px;height:500px;border-radius:34px;background:#111;padding:10px;box-shadow:0 30px 60px rgba(0,0,0,.45)">
+    <div style="height:100%;border-radius:26px;background:#FBF8F9;color:#1B1620;padding:20px 16px;overflow:hidden">
+      <div style="font-size:11px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:#6C3845">Payslip</div>
+      <div style="margin-top:4px;font-size:17px;font-weight:800">October 2026</div>
+      <div style="font-size:12px;color:#6B6470">Sarah Mitchell · Finance</div>
+      <div style="margin-top:14px;font-size:12.5px;display:grid;gap:7px">
+        ${[['Base salary', '$8,000'], ['Bonus', '$2,600'], ['Benefits', '−$420'], ['Other deductions', '−$980']].map(([a, b]) => `<div style="display:flex;justify-content:space-between"><span style="color:#6B6470">${a}</span><b style="color:#1B1620;font-weight:700">${b}</b></div>`).join('')}
+      </div>
+      <div style="margin-top:12px;border-top:1px dashed #D9C8CC;padding-top:12px;display:flex;justify-content:space-between;align-items:baseline"><span style="font-size:12.5px;font-weight:700">Net pay</span><span style="font-size:22px;font-weight:800;color:#6C3845">$9,200</span></div>
+      <div style="margin-top:16px;text-align:center;background:#6C3845;color:#fff;border-radius:999px;padding:9px;font-size:12.5px;font-weight:700">Download PDF</div>
+    </div>
+  </div>
+  <div class="card" style="position:absolute;left:660px;top:190px;width:250px;padding:16px 18px">
+    <div style="display:flex;justify-content:space-between;align-items:center"><span style="font-size:14px;font-weight:700">October run</span><span class="pill ok">Paid</span></div>
+    <div style="margin-top:10px;font-size:12.5px;color:#6B6470;display:grid;gap:6px">
+      ${['48 payslips issued', 'Loan balances updated', 'Expenses marked reimbursed', 'Final settlement closed'].map(t => `<div style="display:flex;align-items:center;gap:6px">${ico('check', 18, '#E5F6EF', '#0F8A5F', 9)}${t}</div>`).join('')}
+    </div>
+  </div>
+  <div class="callout" style="left:660px;top:420px;background:#fff;color:#2E1820">You pay through your own bank</div>
+</div>`,
+
+currency: `<div class="art bg-soft">
+  ${caption('Accurate in every currency', 'One payroll per <b>country or entity</b>', false)}${corner(false)}
+  <div class="card" style="position:absolute;left:390px;top:70px;width:520px;padding:22px 24px">
+    <div style="font-size:17px;font-weight:700">Payroll setups</div>
+    <div style="margin-top:12px;display:grid;grid-template-columns:repeat(3,1fr);gap:10px">
+      ${[['🇺🇸', 'US payroll', 'USD · 48 people'], ['🇬🇧', 'UK payroll', 'GBP · 22 people'], ['🇦🇪', 'UAE payroll', 'AED · 15 people']].map(([f, n, d]) => `<div class="kpi" style="padding:12px"><div style="font-size:22px">${f}</div><div style="margin-top:4px;font-size:14.5px;font-weight:800">${n}</div><small>${d}</small></div>`).join('')}
+    </div>
+    <div style="margin-top:16px;display:flex;justify-content:space-between;align-items:baseline"><span style="font-size:13px;font-weight:700">Payroll cost · last 6 months</span><span style="font-size:12px;color:#6B6470">USD</span></div>
+    <div style="margin-top:8px;height:84px;display:flex;align-items:flex-end;gap:10px">
+      ${[44, 48, 46, 54, 57, 64].map((h, i) => `<div style="flex:1;display:flex;flex-direction:column;align-items:center;gap:4px"><span style="display:block;width:100%;height:${h}px;border-radius:6px 6px 2px 2px;background:${i === 5 ? '#6C3845' : '#D9C8CC'}"></span><span style="font-size:11px;color:#6B6470">${['May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct'][i]}</span></div>`).join('')}
+    </div>
+    <div style="margin-top:8px">${row('EC', 'September 2026 · Paid', 'Approved by Emily Carter · full history kept', '', '<span class="pill ok">Paid</span>')}</div>
+  </div>
+  <div class="callout" style="left:56px;top:300px">Stored in cents and pence</div>
+  <div class="callout" style="left:96px;top:350px;background:#6C3845">No rounding drift in totals</div>
+</div>`,
+
+demo: `<div class="art bg-soft">
+  <div style="position:absolute;left:56px;top:70px;width:390px">
+    <div class="ey" style="font-size:13px;color:#6C3845">Book a demo</div>
+    <div style="--hl:#6C3845;margin-top:12px;font-size:44px;font-weight:800;line-height:1.05;letter-spacing:-.035em">See your payroll run with <b>your own team's data</b></div>
+    <div style="margin-top:16px;font-size:18px;line-height:1.45;color:#6B6470">In 30 minutes, we'll set up a payroll run the way your company pays.</div>
+  </div>
+  ${corner(false)}
+  <div class="card" style="position:absolute;left:500px;top:80px;width:410px;padding:22px">
+    <div style="display:flex;justify-content:space-between;align-items:center"><div style="font-size:17px;font-weight:700">30-minute demo</div><span style="font-size:13px;color:#6B6470">December</span></div>
+    <div style="margin-top:14px;display:grid;grid-template-columns:repeat(5,1fr);gap:6px;text-align:center;font-size:12px;color:#6B6470">${['Mon', 'Tue', 'Wed', 'Thu', 'Fri'].map(d => `<span>${d}</span>`).join('')}
+      ${Array.from({ length: 10 }, (_, i) => `<span style="padding:9px 0;border-radius:9px;font-size:14px;font-weight:600;${i === 7 ? 'background:#6C3845;color:#fff' : 'background:#FBF8F9;color:#1B1620'}">${i + 1}</span>`).join('')}
+    </div>
+    <div style="margin-top:14px;display:grid;grid-template-columns:repeat(3,1fr);gap:8px">${['10:00', '11:30', '14:00'].map((t, i) => `<span style="text-align:center;padding:9px 0;border-radius:9px;font-size:14px;font-weight:700;border:1.5px solid ${i === 1 ? '#6C3845' : '#ECE4E7'};color:${i === 1 ? '#6C3845' : '#1B1620'}">${t}</span>`).join('')}</div>
+    <div style="margin-top:16px;text-align:center;background:#6C3845;color:#fff;border-radius:999px;padding:12px;font-size:15px;font-weight:700">Confirm demo</div>
+  </div>
+</div>`,
+
+end: `<div class="art bg-dark" style="display:grid;place-items:center;text-align:center">
+  <div style="position:relative">
+    ${brand(50, true)}
+    <div style="margin-top:22px;font-size:28px;font-weight:700;color:#fff;letter-spacing:-.02em">Payroll, <span style="color:#D9C8CC">approved and paid.</span></div>
+    <div style="margin-top:6px;font-size:18px;color:${W}.7)">Part of the AI-powered HR app that connects everything</div>
+    <div style="margin-top:28px;display:inline-flex;align-items:center;gap:10px;background:#fff;color:#4A2530;border-radius:999px;padding:15px 28px;font-size:20px;font-weight:800">Book a 30-minute demo <span class="ico" style="width:20px;height:20px"><svg viewBox="0 0 24 24" style="width:100%;height:100%;stroke-width:2.6">${P.arrow}</svg></span></div>
+    <div style="margin-top:16px;font-size:19px;font-weight:600;color:${W}.75)">hrconnect.ai/product/payroll</div>
+  </div>
+</div>`
+};
+
+/* ---------- Storyboard data ---------- */
+const CHAPTERS = [
+  { id: 'introduction', title: 'Introduction', short: 'Intro', color: 'var(--c1)', sub: 'Name the month-end pain in one beat, then state the promise from the Payroll page headline.' },
+  { id: 'how-it-works', title: 'How a run works', short: 'How', color: 'var(--c2)', sub: 'The four steps from the Payroll page, plus the one thing competitors can\'t show: loans, expenses and final pay pulled in automatically.' },
+  { id: 'pay', title: 'Pay and trust', short: 'Pay', color: 'var(--c3)', sub: 'What happens when the run is paid, and why finance can trust the numbers.' },
+  { id: 'demo', title: 'Book a demo', short: 'Demo', color: 'var(--c4)', sub: 'One clear call to action, held long enough to read.' }
+];
+const SCENES = [
+  { ch: 0, f: 'hook', dur: 4, title: 'Month-end chaos',
+    vo: 'It\'s payroll week. Again. Spreadsheets, loan emails, last-minute expenses.',
+    ost: 'Payroll week. Again.',
+    visual: 'Quick push-in on a desk of tilted windows: payroll spreadsheet "FINAL_v4", a loan email thread, an expenses sheet and a sticky note asking about Ashley\'s start date.',
+    audio: 'Music starts low. A calculator tapping and overlapping email pings, then cut to silence.' },
+  { ch: 0, f: 'promise', dur: 5, title: 'The promise',
+    vo: 'With HRConnect.AI, monthly payroll is approved and paid, without the spreadsheet.',
+    ost: 'Monthly payroll, approved and paid without the spreadsheet',
+    visual: 'The windows fold into a single plum card that fills the screen. The logo sits top-left, the headline builds word by word.',
+    audio: 'Music lifts. A soft chime on "approved and paid".' },
+  { ch: 1, f: 'setup', dur: 5, title: 'Set up once',
+    vo: 'Set up pay once: your country, your currency, your earnings and deductions.',
+    ost: 'Your pay rules, set up once',
+    visual: 'Wizard card slides up. Step 1 ticks green, then components drop into the list one by one, each with its Earning or Deduction tag.',
+    audio: 'Beat comes in. Light tick per component.' },
+  { ch: 1, f: 'run', dur: 5, title: 'Create the run',
+    vo: 'Pick the month, and every employee is calculated straight away.',
+    ost: 'Pick the month. Everyone is calculated.',
+    visual: 'Cursor clicks "Create run". The progress bar fills as KPIs count up to 48, $398,400 and $301,250.',
+    audio: 'Rapid soft ticks as the bar fills, landing on a click.' },
+  { ch: 1, f: 'included', dur: 6, title: 'Everything in one run',
+    vo: 'Loan installments, approved expenses, advances and final settlements flow in on their own.',
+    ost: 'Everything due, in one run',
+    visual: 'Four chips appear on the left. Dotted lines draw from each chip into the October run card, and the matching employee row lights up as each one lands.',
+    audio: 'Four rising notes, one per chip. This is the hero moment, so let it breathe.' },
+  { ch: 1, f: 'review', dur: 5, title: 'Review and adjust',
+    vo: 'New joiners are pro-rated. Add a bonus, recalculate, and see exactly what changed.',
+    ost: 'Recalculate. See exactly what changed.',
+    visual: 'Ashley\'s row gets a "Pro-rated" tag. A commission is added to David, "Recalculate" spins, and the amber "What changed" box slides in.',
+    audio: 'Short refresh "whirr", click.' },
+  { ch: 1, f: 'approval', dur: 6, title: 'Approval flow',
+    vo: 'Then it goes for approval. Nothing is paid until someone signs it off.',
+    ost: 'Nothing is paid until it\'s approved',
+    visual: 'Stepper moves from Open to Pending approval. The approver taps Approve, the button turns green and the audit line "Approved by Emily Carter" types in.',
+    audio: 'Satisfying click on Approve.' },
+  { ch: 2, f: 'pay', dur: 6, title: 'Pay and issue payslips',
+    vo: 'Export the bank file, mark it paid, and every employee gets their payslip.',
+    ost: 'Bank file out. Payslips in.',
+    visual: 'Bank file card downloads (XLSX). Status flips to Paid, the checklist ticks down, and a phone slides in showing Sarah\'s payslip.',
+    audio: 'Download "pop", then a paper slide for the payslip.' },
+  { ch: 2, f: 'currency', dur: 5, title: 'Any currency, full history',
+    vo: 'Run separate payrolls for each country or currency, with a full history of who approved what.',
+    ost: 'One payroll per country or entity',
+    visual: 'Three setup tiles flip in (US, UK, UAE). The cost chart bars grow left to right, then the history row appears.',
+    audio: 'Music builds toward the close.' },
+  { ch: 3, f: 'demo', dur: 7, title: 'Book a demo',
+    vo: 'See your own payroll run in HRConnect.AI. Book a 30-minute demo.',
+    ost: 'See your payroll run with your own team\'s data',
+    visual: 'A calendar card slides in. A date and time are picked and the "Confirm demo" button pulses once.',
+    audio: 'Click on confirm.' },
+  { ch: 3, f: 'end', dur: 6, title: 'End card',
+    vo: 'HRConnect.AI Payroll. Approved and paid.',
+    ost: 'Book a 30-minute demo · hrconnect.ai/product/payroll',
+    visual: 'Logo centred, line below, then the call-to-action button and URL. Hold until the end.',
+    audio: 'Music resolves on the final chord.' }
+];
+
+/* ---------- Render ---------- */
+const fmt = s => `${Math.floor(s / 60)}:${String(Math.round(s % 60)).padStart(2, '0')}`;
+let t = 0;
+SCENES.forEach((s, i) => { s.start = t; t += s.dur; s.end = t; s.n = String(i + 1).padStart(2, '0'); });
+const TOTAL = t;
+
+document.getElementById('board').innerHTML = CHAPTERS.map((c, ci) => {
+  const list = SCENES.filter(s => s.ch === ci);
+  return `<section class="chapter" id="${c.id}">
+    <div class="ch-head"><span class="ch-dot" style="background:${c.color}"></span><h2>${ci + 1}. ${c.title}</h2><span class="ch-time">${fmt(list[0].start)}–${fmt(list.at(-1).end)}</span></div>
+    <p class="ch-sub">${c.sub}</p>
+    ${list.map(s => `
+    <article class="scene" id="scene-${s.n}">
+      <div class="frame" data-scale>${F[s.f]}<span class="frame-tag">${fmt(s.start)}–${fmt(s.end)}</span></div>
+      <div>
+        <div class="sc-top"><span class="sc-num">Scene ${s.n}</span><span class="sc-time">${s.dur} seconds</span></div>
+        <h3>${s.title}</h3>
+        <dl class="rows">
+          <div class="row vo"><dt>Voiceover</dt><dd>"${s.vo}"</dd></div>
+          <div class="row ost"><dt>On screen</dt><dd>${s.ost}</dd></div>
+          <div class="row"><dt>Visual</dt><dd>${s.visual}</dd></div>
+          <div class="row"><dt>Audio</dt><dd>${s.audio}</dd></div>
+        </dl>
+      </div>
+    </article>`).join('')}
+  </section>`;
+}).join('');
+
+/* Timeline */
+document.getElementById('tl-bar').innerHTML = CHAPTERS.map((c, ci) => {
+  const d = SCENES.filter(s => s.ch === ci).reduce((a, s) => a + s.dur, 0);
+  return `<a href="#${c.id}" style="flex:${d};background:${c.color}" title="${c.title} · ${d}s"><span class="lg">${c.title}</span><span class="sm">${c.short || c.title}</span></a>`;
+}).join('');
+document.getElementById('tl-scenes').innerHTML = SCENES.map(s => `<a href="#scene-${s.n}" style="flex:${s.dur}" title="Scene ${s.n}: ${s.title} (${fmt(s.start)})"></a>`).join('');
+
+/* Script and facts */
+const scriptText = CHAPTERS.map((c, ci) => `${c.title.toUpperCase()}\n` + SCENES.filter(s => s.ch === ci).map(s => `[${fmt(s.start)}] ${s.vo}`).join('\n')).join('\n\n');
+document.getElementById('script-text').textContent = scriptText;
+const words = SCENES.reduce((a, s) => a + s.vo.split(/\s+/).length, 0);
+document.getElementById('f-words').textContent = words + ' words';
+document.getElementById('f-scenes').textContent = SCENES.length;
+document.getElementById('copy-script').addEventListener('click', async e => {
+  const b = e.currentTarget;
+  try { await navigator.clipboard.writeText(scriptText); b.textContent = 'Copied'; }
+  catch { const r = document.createRange(); r.selectNodeContents(document.getElementById('script-text')); getSelection().removeAllRanges(); getSelection().addRange(r); b.textContent = 'Selected, press Ctrl/Cmd+C'; }
+  setTimeout(() => b.textContent = 'Copy script', 1800);
+});
+
+/* Scale frames */
+const ro = new ResizeObserver(es => es.forEach(e => e.target.style.setProperty('--s', e.contentRect.width / 960)));
+document.querySelectorAll('[data-scale]').forEach(el => ro.observe(el));
+
+/* ---------- Animatic player ---------- */
+const player = document.getElementById('player'), stage = document.getElementById('p-stage'), cap = document.getElementById('p-cap'),
+      prog = document.getElementById('p-prog'), time = document.getElementById('p-time'), pauseBtn = document.getElementById('p-pause');
+let idx = 0, elapsed = 0, last = 0, raf = 0, paused = false;
+ro.observe(stage); stage.dataset.scale = '';
+function show(i) {
+  idx = Math.max(0, Math.min(SCENES.length - 1, i));
+  elapsed = SCENES[idx].start;
+  stage.querySelectorAll('.art').forEach(n => n.remove());
+  stage.insertAdjacentHTML('afterbegin', F[SCENES[idx].f]);
+  cap.textContent = SCENES[idx].vo;
+}
+function tick(now) {
+  if (!paused) {
+    elapsed += (now - last) / 1000;
+    if (elapsed >= TOTAL) { elapsed = TOTAL; paused = true; pauseBtn.textContent = 'Replay'; }
+    else if (elapsed >= SCENES[idx].end) show(idx + 1), elapsed = SCENES[idx].start;
+  }
+  last = now;
+  prog.style.width = (elapsed / TOTAL * 100) + '%';
+  time.textContent = `${fmt(Math.floor(elapsed))} / ${fmt(TOTAL)}`;
+  raf = requestAnimationFrame(tick);
+}
+function open() {
+  player.classList.add('open'); document.body.style.overflow = 'hidden';
+  paused = false; pauseBtn.textContent = 'Pause'; show(0);
+  last = performance.now(); cancelAnimationFrame(raf); raf = requestAnimationFrame(tick);
+  pauseBtn.focus();
+}
+function close() { player.classList.remove('open'); document.body.style.overflow = ''; cancelAnimationFrame(raf); }
+document.getElementById('play').addEventListener('click', open);
+document.getElementById('p-close').addEventListener('click', close);
+document.getElementById('p-prev').addEventListener('click', () => show(idx - 1));
+document.getElementById('p-next').addEventListener('click', () => show(idx + 1));
+pauseBtn.addEventListener('click', () => {
+  if (elapsed >= TOTAL) { show(0); paused = false; pauseBtn.textContent = 'Pause'; return; }
+  paused = !paused; pauseBtn.textContent = paused ? 'Play' : 'Pause';
+});
+document.addEventListener('keydown', e => {
+  if (!player.classList.contains('open')) return;
+  if (e.key === 'Escape') close();
+  if (e.key === 'ArrowRight') show(idx + 1);
+  if (e.key === 'ArrowLeft') show(idx - 1);
+  if (e.key === ' ') { e.preventDefault(); pauseBtn.click(); }
+});
+</script>
+</body>
+</html>

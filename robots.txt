@@ -1,5 +1,6 @@
 User-agent: *
 Disallow: /_build/
 Disallow: /research/
+Disallow: /internal-resources/
 
 Sitemap: https://www.hrconnect.ai/sitemap.xml

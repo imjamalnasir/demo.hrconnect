@@ -1,0 +1,179 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Promo Videos</title>
+<meta name="description" content="All HRConnect.AI promo videos in one place: pick a product on the left to watch its video. Internal page, not linked from the website.">
+<meta name="theme-color" content="#6C3845">
+<link rel="icon" href="../assets/img/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Sora:wght@700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/css/site.css">
+<link rel="stylesheet" href="../assets/css/promo-video.css">
+<style>
+body{background:#FBF8F9}
+.preview-note{background:#1B1620;color:#fff;font-size:13px;text-align:center;padding:9px 16px}
+.preview-note b{color:#E6CFD5}
+.vl-top{max-width:1320px;margin:0 auto;padding:36px 24px 8px;display:flex;align-items:flex-end;justify-content:space-between;gap:16px;flex-wrap:wrap}
+.vl-top h1{margin:6px 0 0;font-size:clamp(28px,3.4vw,40px);line-height:1.1;letter-spacing:-.02em}
+.vl-top p{margin:8px 0 0;color:var(--muted,#6B6470);max-width:620px}
+.vl{max-width:1320px;margin:0 auto;padding:20px 24px 64px;display:grid;grid-template-columns:300px minmax(0,1fr);gap:28px;align-items:start}
+
+/* Left: product list */
+.vl-list{position:sticky;top:20px;background:#fff;border:1px solid var(--line,#ECE4E7);border-radius:18px;padding:10px;max-height:calc(100vh - 40px);overflow:auto}
+.vl-list h2{font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted,#6B6470);margin:10px 12px 8px;font-weight:700}
+.vl-list ul{list-style:none;margin:0;padding:0;display:grid;gap:2px}
+.vl-item{width:100%;display:flex;align-items:center;gap:12px;padding:10px 12px;border:0;border-radius:12px;background:none;text-align:left;cursor:pointer;font:inherit;color:var(--ink,#1B1620);transition:background .15s}
+.vl-item:hover{background:var(--brand-soft,#F6EEF0)}
+.vl-item .ic{flex:none;width:36px;height:36px;border-radius:10px;display:grid;place-items:center;background:var(--brand-soft,#F6EEF0);color:var(--brand,#6C3845)}
+.vl-item .ic svg{width:18px;height:18px}
+.vl-item b{display:block;font-size:14.5px;font-weight:600;line-height:1.25}
+.vl-item small{display:block;font-size:12.5px;color:var(--muted,#6B6470);margin-top:2px}
+.vl-item .tag{margin-left:auto;flex:none;font-size:11px;font-weight:600;padding:3px 8px;border-radius:999px;background:#E7F4EE;color:#0F8A5F}
+.vl-item .tag.soon{background:#F3EFF1;color:#8A8290}
+.vl-item[aria-current="true"]{background:var(--brand,#6C3845);color:#fff}
+.vl-item[aria-current="true"] .ic{background:rgba(255,255,255,.16);color:#fff}
+.vl-item[aria-current="true"] small{color:rgba(255,255,255,.75)}
+.vl-item[aria-current="true"] .tag{background:rgba(255,255,255,.18);color:#fff}
+.vl-sep{height:1px;background:var(--line,#ECE4E7);margin:8px 12px}
+
+/* Right: video */
+.vl-panel[hidden]{display:none}
+.vl-head{display:flex;align-items:flex-end;justify-content:space-between;gap:16px;flex-wrap:wrap;margin-bottom:16px}
+.vl-head h2{margin:4px 0 0;font-size:26px;letter-spacing:-.01em}
+.vl-head p{margin:6px 0 0;color:var(--muted,#6B6470);max-width:640px}
+.vl-links{display:flex;gap:8px;flex-wrap:wrap}
+.vl-links a{font-size:13.5px;font-weight:600;padding:8px 14px;border-radius:999px;border:1px solid var(--line,#ECE4E7);background:#fff;color:var(--ink,#1B1620);text-decoration:none}
+.vl-links a:hover{border-color:var(--brand-tint,#D9C8CC);background:var(--brand-soft,#F6EEF0)}
+.vl-panel .pv-frame{max-width:none}
+.vl-soon{aspect-ratio:16/9;border-radius:20px;background:linear-gradient(135deg,#2E1820,#6C3845);color:#fff;display:grid;place-items:center;text-align:center;padding:24px}
+.vl-soon b{display:block;font-size:24px;margin-bottom:8px}
+.vl-soon span{color:rgba(255,255,255,.75)}
+
+@media (max-width:900px){
+  .vl{grid-template-columns:1fr}
+  .vl-list{position:static;max-height:none}
+}
+</style>
+</head>
+<body>
+<div class="preview-note"><b>Internal preview:</b> all product promo videos in one place. This page is not linked from the site.</div>
+
+<div class="vl-top">
+  <div>
+    <span class="eyebrow">See it in action</span>
+    <h1>Promo videos</h1>
+    <p>Pick a product on the left to watch its 60-second video. Products without a video yet are marked "Coming soon".</p>
+  </div>
+  <div class="vl-links"><a href="video-storyboard.html">Main storyboard</a><a href="payroll-video-storyboard.html">Payroll storyboard</a><a href="expenses-video-storyboard.html">Expenses storyboard</a></div>
+</div>
+
+<main class="vl" id="main">
+  <nav class="vl-list" aria-label="Products">
+    <h2>Videos</h2>
+    <ul id="vl-ready"></ul>
+    <div class="vl-sep"></div>
+    <h2>Coming soon</h2>
+    <ul id="vl-soon"></ul>
+  </nav>
+
+  <div class="vl-stage">
+    <section class="vl-panel" data-id="overview" hidden>
+      <div class="vl-head">
+        <div><span class="eyebrow">Platform overview</span><h2>HRConnect.AI in 60 seconds</h2><p>The whole platform: HR, payroll, leave, expenses and the AI assistant, plus implementation and support.</p></div>
+        <div class="vl-links"><a href="video-storyboard.html">Storyboard</a><a href="promo-video.html">Open on its own</a><a href="../product/index.html">Product page</a></div>
+      </div>
+      <div class="pv-frame"><div class="pv" id="pv-overview" data-demo-href="../book-a-demo/index.html"></div><div class="pv-chapters" role="group" aria-label="Video chapters"></div></div>
+    </section>
+
+    <section class="vl-panel" data-id="payroll" hidden>
+      <div class="vl-head">
+        <div><span class="eyebrow">Payroll</span><h2>Payroll in 60 seconds</h2><p>Monthly payroll with approvals, payslips and bank files, with loans, expenses and final pay included in the run.</p></div>
+        <div class="vl-links"><a href="payroll-video-storyboard.html">Storyboard</a><a href="payroll-video.html">Open on its own</a><a href="../product/payroll/index.html">Product page</a></div>
+      </div>
+      <div class="pv-frame"><div class="pv" id="pv-payroll" data-demo-href="../book-a-demo/index.html"></div><div class="pv-chapters" role="group" aria-label="Video chapters"></div></div>
+    </section>
+
+    <section class="vl-panel" data-id="expenses" hidden>
+      <div class="vl-head">
+        <div><span class="eyebrow">Expenses &amp; Advances</span><h2>Expenses &amp; Advances in 60 seconds</h2><p>Snap the receipt and AI fills in the claim. Advances settle against claims, and everything is paid through payroll.</p></div>
+        <div class="vl-links"><a href="expenses-video-storyboard.html">Storyboard</a><a href="expenses-video.html">Open on its own</a><a href="../product/expenses/index.html">Product page</a></div>
+      </div>
+      <div class="pv-frame"><div class="pv" id="pv-expenses" data-demo-href="../book-a-demo/index.html"></div><div class="pv-chapters" role="group" aria-label="Video chapters"></div></div>
+    </section>
+
+    <section class="vl-panel" data-id="soon" hidden>
+      <div class="vl-head">
+        <div><span class="eyebrow" id="soon-eyebrow"></span><h2 id="soon-title"></h2><p id="soon-desc"></p></div>
+        <div class="vl-links"><a id="soon-link" href="#">Product page</a></div>
+      </div>
+      <div class="vl-soon"><div><b>Video coming soon</b><span>This product doesn't have a promo video yet.</span></div></div>
+    </section>
+  </div>
+</main>
+
+<script>
+/* Product list. "video: true" products have a player panel above; the rest show "Coming soon". */
+const P = (d) => `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${d}</svg>`;
+const PRODUCTS = [
+  { id: 'overview', name: 'Platform overview', desc: 'Every module in one place', href: '../product/index.html', video: true, icon: P('<path d="m12 2 10 5-10 5L2 7Z"/><path d="m2 17 10 5 10-5M2 12l10 5 10-5"/>') },
+  { id: 'payroll', name: 'Payroll', desc: 'Monthly payroll with approvals and payslips', href: '../product/payroll/index.html', video: true, icon: P('<rect x="2" y="6" width="20" height="12" rx="2"/><circle cx="12" cy="12" r="2"/><path d="M6 12h.01M18 12h.01"/>') },
+  { id: 'expenses', name: 'Expenses & Advances', desc: 'Claims with AI receipt scanning', href: '../product/expenses/index.html', video: true, icon: P('<path d="M4 2v20l2-1 2 1 2-1 2 1 2-1 2 1 2-1 2 1V2l-2 1-2-1-2 1-2-1-2 1-2-1-2 1Z"/><path d="M16 8h-6a2 2 0 1 0 0 4h4a2 2 0 1 1 0 4H8"/><path d="M12 17.5v-11"/>') },
+  { id: 'core-hr', name: 'Core HR & Employee Records', desc: 'Profiles, documents and org chart', href: '../product/core-hr/index.html', icon: P('<path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/>') },
+  { id: 'leave', name: 'Leave Management', desc: 'Time-off requests, balances and carry-over', href: '../product/leave/index.html', icon: P('<rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/>') },
+  { id: 'loans', name: 'Employee Loans', desc: 'Loans repaid through payroll', href: '../product/loans/index.html', icon: P('<path d="M21 12V7H5a2 2 0 0 1 0-4h14v4"/><path d="M3 5v14a2 2 0 0 0 2 2h16v-5"/><path d="M18 12a2 2 0 0 0 0 4h4v-4Z"/>') },
+  { id: 'offboarding', name: 'Offboarding & Final Settlement', desc: 'Exit checklist and final pay', href: '../product/offboarding/index.html', icon: P('<path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4"/><path d="m16 17 5-5-5-5"/><path d="M21 12H9"/>') },
+  { id: 'self-service', name: 'Employee Self-Service', desc: 'Everything employees need, in one place', href: '../product/self-service/index.html', icon: P('<circle cx="12" cy="8" r="5"/><path d="M20 21a8 8 0 0 0-16 0"/>') },
+  { id: 'ai', name: 'HR AI Assistant', desc: 'Answers from your policies and our guides', href: '../product/ai/index.html', icon: P('<path d="M12 3l1.9 5.1L19 10l-5.1 1.9L12 17l-1.9-5.1L5 10l5.1-1.9Z"/><path d="M19 3v4M17 5h4M5 17v4M3 19h4"/>') },
+  { id: 'policies', name: 'Company Policies', desc: 'Publish policies employees can read', href: '../product/policies/index.html', icon: P('<path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8Z"/><path d="M14 2v6h6M16 13H8M16 17H8M10 9H8"/>') },
+  { id: 'celebrations', name: 'Employee Celebrations', desc: 'Automatic birthday and anniversary cards', href: '../product/celebrations/index.html', icon: P('<rect x="3" y="8" width="18" height="4" rx="1"/><path d="M12 8v13M19 12v7a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2v-7"/><path d="M7.5 8a2.5 2.5 0 0 1 0-5C10 3 12 8 12 8s2-5 4.5-5a2.5 2.5 0 0 1 0 5"/>') },
+  { id: 'reports', name: 'Dashboards & Reports', desc: 'Dashboards for every role', href: '../product/reports/index.html', icon: P('<path d="M3 3v18h18"/><path d="M18 17V9M13 17V5M8 17v-3"/>') }
+];
+const esc = s => s.replace(/&/g, '&amp;');
+const item = p => `<li><button class="vl-item" type="button" data-id="${p.id}"><span class="ic">${p.icon}</span><span><b>${esc(p.name)}</b><small>${esc(p.desc)}</small></span><span class="tag${p.video ? '' : ' soon'}">${p.video ? '1:00' : 'Soon'}</span></button></li>`;
+document.getElementById('vl-ready').innerHTML = PRODUCTS.filter(p => p.video).map(item).join('');
+document.getElementById('vl-soon').innerHTML = PRODUCTS.filter(p => !p.video).map(item).join('');
+
+/* Each video script (and the music) attaches to the one ".pv[data-auto]" on the page when it loads,
+   so data-auto is moved to the next player before each script runs. */
+function arm(id) {
+  document.querySelectorAll('.pv[data-auto]').forEach(el => el.removeAttribute('data-auto'));
+  document.getElementById(id).setAttribute('data-auto', '');
+}
+arm('pv-overview');
+</script>
+<script src="../assets/js/promo-video.js"></script>
+<script src="../assets/js/promo-video-music.js"></script>
+<script>arm('pv-payroll');</script>
+<script src="../assets/js/payroll-video.js"></script>
+<script src="../assets/js/promo-video-music.js"></script>
+<script>arm('pv-expenses');</script>
+<script src="../assets/js/expenses-video.js"></script>
+<script src="../assets/js/promo-video-music.js"></script>
+<script>
+/* Switching: hiding a panel takes its player out of view, which pauses it; the shown one autoplays (muted) when in view. */
+function show(id) {
+  const p = PRODUCTS.find(x => x.id === id) || PRODUCTS[0];
+  document.querySelectorAll('.vl-panel').forEach(el => el.hidden = el.dataset.id !== (p.video ? p.id : 'soon'));
+  document.querySelectorAll('.vl-item').forEach(b => b.setAttribute('aria-current', String(b.dataset.id === p.id)));
+  if (!p.video) {
+    document.getElementById('soon-eyebrow').textContent = p.name;
+    document.getElementById('soon-title').textContent = p.name;
+    document.getElementById('soon-desc').textContent = p.desc + '.';
+    document.getElementById('soon-link').href = p.href;
+  }
+  if (location.hash.slice(1) !== p.id) history.replaceState(null, '', '#' + p.id);
+}
+document.querySelector('.vl-list').addEventListener('click', e => {
+  const b = e.target.closest('.vl-item'); if (!b) return;
+  show(b.dataset.id);
+  if (matchMedia('(max-width:900px)').matches) document.querySelector('.vl-stage').scrollIntoView({ behavior: 'smooth' });
+});
+window.addEventListener('hashchange', () => show(location.hash.slice(1)));
+show(location.hash.slice(1) || 'overview');
+</script>
+</body>
+</html>

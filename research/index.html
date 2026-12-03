@@ -1,0 +1,182 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Marketing Hub</title>
+<meta name="description" content="Internal hub for HRConnect.AI marketing work: videos, banners, contracts, sales documents, logo and brand, and competitor research. Not linked from the website.">
+<meta name="theme-color" content="#6C3845">
+<link rel="icon" href="../assets/img/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--brand:#6C3845;--deep:#2E1820;--soft:#F6EEF0;--tint:#D9C8CC;--ink:#1B1620;--muted:#6B6470;--line:#ECE4E7;--bg:#FBF8F9}
+*{box-sizing:border-box}
+html,body{height:100%;margin:0}
+body{font:15px/1.5 Inter,system-ui,sans-serif;color:var(--ink);background:var(--bg);display:flex;flex-direction:column}
+a{color:inherit}
+
+/* Top bar and tabs */
+.top{flex:none;background:var(--deep);color:#fff;display:flex;align-items:center;gap:24px;padding:0 20px;min-height:60px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;font-weight:700;white-space:nowrap}
+.brand svg{width:30px;height:30px}
+.brand small{display:block;font-size:11px;font-weight:500;color:rgba(255,255,255,.6);letter-spacing:.02em}
+.tabs{display:flex;gap:4px;overflow-x:auto;scrollbar-width:none;align-self:stretch;align-items:flex-end}
+.tabs::-webkit-scrollbar{display:none}
+.tab{flex:none;display:flex;align-items:center;gap:8px;padding:0 16px;height:46px;border-radius:12px 12px 0 0;color:rgba(255,255,255,.72);text-decoration:none;font-weight:600;font-size:14px;transition:background .15s,color .15s}
+.tab svg{width:17px;height:17px}
+.tab:hover{color:#fff;background:rgba(255,255,255,.08)}
+.tab[aria-current="page"]{background:var(--bg);color:var(--brand)}
+.top .note{margin-left:auto;font-size:12px;color:rgba(255,255,255,.55);white-space:nowrap}
+
+/* Body: sidebar + viewer */
+.body{flex:1;min-height:0;display:flex}
+.side{flex:none;width:272px;border-right:1px solid var(--line);background:#fff;overflow:auto;padding:14px 10px}
+.side[hidden]{display:none}
+.side h2{font-size:11.5px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin:14px 12px 6px;font-weight:700}
+.side h2:first-child{margin-top:4px}
+.side ul{list-style:none;margin:0;padding:0;display:grid;gap:2px}
+.side a{display:block;padding:9px 12px;border-radius:10px;text-decoration:none;transition:background .15s}
+.side a b{display:block;font-size:14px;font-weight:600;line-height:1.3}
+.side a small{display:block;font-size:12.5px;color:var(--muted);margin-top:1px}
+.side a:hover{background:var(--soft)}
+.side a[aria-current="page"]{background:var(--brand);color:#fff}
+.side a[aria-current="page"] small{color:rgba(255,255,255,.75)}
+
+.view{flex:1;min-width:0;display:flex;flex-direction:column}
+.bar{flex:none;display:flex;align-items:center;gap:12px;padding:10px 18px;border-bottom:1px solid var(--line);background:#fff}
+.bar h1{margin:0;font-size:16px;font-weight:700;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.bar .crumb{color:var(--muted);font-weight:500}
+.bar a{margin-left:auto;flex:none;font-size:13px;font-weight:600;padding:7px 12px;border-radius:999px;border:1px solid var(--line);text-decoration:none;display:inline-flex;align-items:center;gap:6px}
+.bar a:hover{background:var(--soft);border-color:var(--tint)}
+.bar a svg{width:14px;height:14px}
+.frame{flex:1;min-height:0;position:relative;background:#fff}
+.frame iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+
+@media (max-width:860px){
+  .top{flex-wrap:wrap;padding:10px 14px 0;gap:8px}
+  .top .note{display:none}
+  .tabs{width:100%}
+  .body{flex-direction:column}
+  .side{width:auto;border-right:0;border-bottom:1px solid var(--line);padding:8px;max-height:none}
+  .side h2{display:none}
+  .side ul{display:flex;overflow-x:auto;gap:6px}
+  .side li{flex:none}
+  .side a{white-space:nowrap;border:1px solid var(--line);border-radius:999px;padding:7px 14px}
+  .side a small{display:none}
+  .side a b{font-size:13px}
+}
+</style>
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="#videos"><svg viewBox="0 0 48 48" aria-hidden="true"><rect width="48" height="48" rx="13" fill="#6C3845" stroke="rgba(255,255,255,.25)"/><path d="M14 13V35M34 13V35M14 24H34" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round"/><circle cx="14" cy="13" r="3.4" fill="#fff"/><circle cx="14" cy="35" r="3.4" fill="#fff"/><circle cx="34" cy="13" r="3.4" fill="#fff"/><circle cx="34" cy="35" r="3.4" fill="#fff"/><circle cx="24" cy="24" r="4.4" fill="#D9C8CC"/></svg><span>HRConnect.AI<small>Marketing hub</small></span></a>
+  <nav class="tabs" id="tabs" aria-label="Sections"></nav>
+  <span class="note">Internal · not linked from the site</span>
+</header>
+<div class="body">
+  <nav class="side" id="side" aria-label="Pages in this section"></nav>
+  <main class="view">
+    <div class="bar"><h1 id="title"></h1><a id="open" href="#" target="_blank" rel="noopener">Open in new tab <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 3h6v6M10 14 21 3M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/></svg></a></div>
+    <div class="frame"><iframe id="frame" title="Selected page"></iframe></div>
+  </main>
+</div>
+
+<script>
+/* Sections (tabs) → groups → pages. Every page is an existing file in /research/, shown in the frame.
+   To add a page, add an entry here. The address is #section/page, so any page can be linked to directly. */
+const I = d => `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${d}</svg>`;
+const SECTIONS = [
+  { id: 'videos', name: 'Videos', icon: I('<rect x="2" y="5" width="15" height="14" rx="2"/><path d="m17 10 5-3v10l-5-3"/>'), groups: [
+    { name: 'Videos', pages: [
+      { id: 'all', name: 'All promo videos', desc: 'Pick a product, watch its video', src: 'videos.html' },
+      { id: 'overview', name: 'Platform overview', desc: 'HRConnect.AI in 60 seconds', src: 'promo-video.html' },
+      { id: 'payroll', name: 'Payroll', desc: 'Payroll in 60 seconds', src: 'payroll-video.html' },
+      { id: 'expenses', name: 'Expenses & Advances', desc: 'Expenses in 60 seconds', src: 'expenses-video.html' }
+    ]},
+    { name: 'Storyboards', pages: [
+      { id: 'overview-storyboard', name: 'Platform overview', desc: 'Main promo storyboard', src: 'video-storyboard.html' },
+      { id: 'payroll-storyboard', name: 'Payroll', desc: 'Payroll storyboard', src: 'payroll-video-storyboard.html' },
+      { id: 'expenses-storyboard', name: 'Expenses & Advances', desc: 'Expenses storyboard', src: 'expenses-video-storyboard.html' }
+    ]}
+  ]},
+  { id: 'banners', name: 'Banners', icon: I('<rect x="2" y="6" width="20" height="12" rx="2"/><path d="M6 14l3-3 3 3 2-2 4 4"/>'), groups: [
+    { name: 'Banners', pages: [
+      { id: 'linkedin', name: 'LinkedIn banners', desc: 'Company and personal covers', src: 'linkedin-banners.html' },
+      { id: 'spotlight', name: 'Spotlight backgrounds', desc: 'Animated background options', src: 'spotlight-bg-animations.html' }
+    ]}
+  ]},
+  { id: 'contracts', name: 'Contracts', icon: I('<path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8Z"/><path d="M14 2v6h6M9 13h6M9 17h4"/>'), groups: [
+    { name: 'Overview', pages: [
+      { id: 'all', name: 'All contracts', desc: 'Downloads in PDF and Word', src: 'contracts.html' }
+    ]},
+    { name: 'Customer contracts', pages: [
+      { id: 'msa', name: 'Master Subscription Agreement', desc: 'Main customer terms', src: 'contracts/HRConnect-AI-Master-Subscription-Agreement.html' },
+      { id: 'order-form', name: 'Order Form', desc: 'Plan, seats and price', src: 'contracts/HRConnect-AI-Order-Form.html' },
+      { id: 'dpa', name: 'Data Processing Agreement', desc: 'How customer data is handled', src: 'contracts/HRConnect-AI-Data-Processing-Agreement.html' },
+      { id: 'sla', name: 'Service Level Agreement', desc: 'Uptime and support', src: 'contracts/HRConnect-AI-Service-Level-Agreement.html' }
+    ]},
+    { name: 'People and partners', pages: [
+      { id: 'offer-letter', name: 'Offer Letter', desc: 'For new hires', src: 'contracts/HRConnect-AI-Offer-Letter.html' },
+      { id: 'employment', name: 'Employment Contract', desc: 'Full-time employees', src: 'contracts/HRConnect-AI-Employment-Contract.html' },
+      { id: 'contractor', name: 'Independent Contractor Agreement', desc: 'Freelancers and contractors', src: 'contracts/HRConnect-AI-Independent-Contractor-Agreement.html' },
+      { id: 'nda', name: 'Mutual NDA', desc: 'Before sharing details', src: 'contracts/HRConnect-AI-Mutual-NDA.html' }
+    ]}
+  ]},
+  { id: 'sales', name: 'Sales Docs', icon: I('<path d="M3 3v18h18"/><path d="M18 17V9M13 17V5M8 17v-3"/>'), groups: [
+    { name: 'Sales documents', pages: [
+      { id: 'all', name: 'All sales documents', desc: 'Downloads and previews', src: 'sales-documents.html' },
+      { id: 'pitch-deck', name: 'Sales pitch deck', desc: 'Slides for sales calls', src: 'sales-docs/pitch-deck.html' },
+      { id: 'one-pager', name: 'Product one-pager', desc: 'One page to leave behind', src: 'sales-docs/one-pager.html' }
+    ]}
+  ]},
+  { id: 'brand', name: 'Logo / Brand', icon: I('<circle cx="13.5" cy="6.5" r="1.5"/><circle cx="17.5" cy="10.5" r="1.5"/><circle cx="8.5" cy="7.5" r="1.5"/><circle cx="6.5" cy="12.5" r="1.5"/><path d="M12 2a10 10 0 1 0 0 20c1.1 0 2-.9 2-2 0-.5-.2-1-.5-1.3-.3-.4-.5-.8-.5-1.3 0-1.1.9-2 2-2h2.4A5.6 5.6 0 0 0 22 9.8C22 5.5 17.5 2 12 2Z"/>'), groups: [
+    { name: 'Logo', pages: [
+      { id: 'final-v1', name: 'Final logo v1', desc: 'The selected logo', src: 'final-logo-v1.html' },
+      { id: 'selected-v2', name: 'Selected logo v2', desc: 'Second round', src: 'selected-logo-v2.html' },
+      { id: 'selected', name: 'Selected logos', desc: 'Shortlist', src: 'selected-logos.html' },
+      { id: 'samples', name: 'Logo samples', desc: 'All first-round ideas', src: 'logo-samples.html' }
+    ]},
+    { name: 'Motion', pages: [
+      { id: 'animated-h', name: 'Animated H logo v1', desc: 'Logo animation', src: 'animated-h-logo-v1.html' }
+    ]}
+  ]},
+  { id: 'competitors', name: 'Competitors', icon: I('<circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/>'), groups: [
+    { name: 'Competitors', pages: [
+      { id: 'websites', name: 'Competitor websites', desc: 'How other HR tools present themselves', src: 'competitors-websites.html' }
+    ]},
+    { name: 'Website research', pages: [
+      { id: 'sitemap', name: 'Proposed sitemap', desc: 'Pages planned for our website', src: 'hrconnect-proposed-sitemap.html' }
+    ]}
+  ]}
+];
+
+const esc = s => s.replace(/&/g, '&amp;');
+const pagesOf = sec => sec.groups.flatMap(g => g.pages);
+const $ = id => document.getElementById(id);
+$('tabs').innerHTML = SECTIONS.map(s => `<a class="tab" href="#${s.id}" data-id="${s.id}">${s.icon}${esc(s.name)}</a>`).join('');
+
+function route() {
+  const [sid, pid] = location.hash.slice(1).split('/');
+  const sec = SECTIONS.find(s => s.id === sid) || SECTIONS[0];
+  const pages = pagesOf(sec), page = pages.find(p => p.id === pid) || pages[0];
+
+  document.querySelectorAll('.tab').forEach(t => t.setAttribute('aria-current', t.dataset.id === sec.id ? 'page' : 'false'));
+  // The sidebar only appears when a section has more than one page
+  const side = $('side');
+  side.hidden = pages.length < 2;
+  side.innerHTML = sec.groups.map(g => `${sec.groups.length > 1 || g.pages.length > 1 ? `<h2>${esc(g.name)}</h2>` : ''}<ul>${g.pages.map(p =>
+    `<li><a href="#${sec.id}/${p.id}" ${p === page ? 'aria-current="page"' : ''}><b>${esc(p.name)}</b><small>${esc(p.desc)}</small></a></li>`).join('')}</ul>`).join('');
+
+  $('title').innerHTML = `<span class="crumb">${esc(sec.name)} /</span> ${esc(page.name)}`;
+  $('open').href = page.src;
+  if ($('frame').getAttribute('src') !== page.src) $('frame').src = page.src;
+  document.title = `${page.name} · ${sec.name} · Marketing Hub`;
+}
+window.addEventListener('hashchange', route);
+route();
+</script>
+</body>
+</html>

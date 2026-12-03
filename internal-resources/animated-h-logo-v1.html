@@ -1,0 +1,432 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Animated H Logo v1</title>
+<meta name="description" content="Animation options for the final HRConnect.AI Neural H logo. Internal page, not linked from the website.">
+<link rel="icon" href="../assets/img/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Sora:wght@600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --brand:#6C3845; --brand-deep:#4A2530; --brand-ink:#2E1820;
+  --brand-soft:#F6EEF0; --brand-tint:#D9C8CC;
+  --ink:#1B1620; --text:#3A3340; --muted:#6B6470;
+  --bg:#FBF8F9; --card:#FFFFFF; --line:#ECE4E7;
+  --spd:1;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font:15px/1.55 Inter,system-ui,-apple-system,"Segoe UI",sans-serif;-webkit-font-smoothing:antialiased}
+.wrap{max-width:1240px;margin:0 auto;padding:0 24px}
+header.top{padding-top:56px;padding-bottom:24px}
+.eyebrow{display:inline-block;font-size:12px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--brand);background:var(--brand-soft);padding:5px 10px;border-radius:999px}
+h1{margin:14px 0 8px;font-size:clamp(30px,4.4vw,46px);line-height:1.1;letter-spacing:-.025em;color:var(--ink)}
+h2.sec{margin:40px 0 6px;font-size:clamp(22px,2.6vw,28px);letter-spacing:-.02em;color:var(--ink)}
+.sec-lead{margin:0 0 18px;color:var(--muted);max-width:720px}
+.lead{max-width:720px;color:var(--muted);font-size:16px}
+.lead a{color:var(--brand)}
+.toolbar{display:flex;flex-wrap:wrap;gap:8px 18px;margin-top:22px;align-items:center}
+.tgroup{display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+.tgroup > span{font-size:13px;color:var(--muted);margin-right:2px}
+.chip{font:inherit;font-size:13px;font-weight:500;padding:7px 14px;border-radius:999px;border:1px solid var(--line);background:#fff;color:var(--ink);cursor:pointer}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+.chip:focus-visible{outline:2px solid var(--brand);outline-offset:2px}
+
+/* ---------- Playground ---------- */
+.play{background:var(--card);border:1px solid var(--line);border-radius:20px;overflow:hidden;display:grid;grid-template-columns:1.35fr 1fr;box-shadow:0 1px 2px rgba(46,24,32,.04),0 10px 30px rgba(46,24,32,.05)}
+.stage{display:flex;align-items:center;justify-content:center;min-height:340px;padding:32px 20px;transition:background .25s}
+.stage.bg-light{background:#fff}
+.stage.bg-dark{background:#2E1820}
+.stage.bg-brand{background:#6C3845}
+body[data-pal="black"] .stage.bg-dark{background:#0A0A0A}
+body[data-pal="black"] .stage.bg-brand{background:#2B2B2B}
+.stage .lockup{font-size:clamp(26px,4.2vw,50px)}
+.controls{border-left:1px solid var(--line);padding:20px 22px;display:flex;flex-direction:column;gap:16px}
+.controls fieldset{border:0;margin:0;padding:0}
+.controls legend{font-size:12px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);margin-bottom:8px;padding:0}
+.opts{display:flex;flex-wrap:wrap;gap:6px}
+.opts label{position:relative;cursor:pointer}
+.opts input{position:absolute;opacity:0;pointer-events:none}
+.opts label span{display:inline-block;font-size:13px;font-weight:500;padding:6px 12px;border-radius:999px;border:1px solid var(--line);background:#fff;color:var(--ink)}
+.opts input:checked + span{background:var(--brand);border-color:var(--brand);color:#fff}
+.opts input:focus-visible + span{outline:2px solid var(--brand);outline-offset:2px}
+body[data-pal="black"] .opts input:checked + span,body[data-pal="black"] .chip[aria-pressed="true"]{background:#0A0A0A;border-color:#0A0A0A}
+.classes{font:12px/1.5 ui-monospace,SFMono-Regular,Menlo,monospace;color:var(--muted);background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:8px 10px;word-break:break-word}
+.classes b{color:var(--ink);font-weight:600}
+
+/* ---------- Preset cards ---------- */
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(360px,1fr));gap:20px;padding:4px 0 24px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;overflow:hidden;display:flex;flex-direction:column;box-shadow:0 1px 2px rgba(46,24,32,.04),0 10px 30px rgba(46,24,32,.05)}
+.hero{display:flex;align-items:center;justify-content:center;min-height:180px;padding:28px 20px;background:#fff;border-bottom:1px solid var(--line)}
+.hero .lockup{font-size:30px}
+.swatches{display:grid;grid-template-columns:1fr 1fr;border-bottom:1px solid var(--line)}
+.swatches > div{display:flex;align-items:center;justify-content:center;padding:18px 12px;min-height:110px}
+.swatches .lockup{font-size:16px}
+.sw-dark{background:#2E1820} .sw-brand{background:#6C3845}
+body[data-pal="black"] .sw-dark{background:#0A0A0A}
+body[data-pal="black"] .sw-brand{background:#2B2B2B}
+.sizes{display:flex;flex-wrap:wrap;align-items:flex-end;gap:16px;padding:14px 18px;border-bottom:1px solid var(--line);background:var(--bg)}
+.sizes small{font-size:11px;color:var(--muted);display:block;text-align:center;margin-top:4px}
+.meta{padding:16px 18px 18px;display:flex;flex-direction:column;gap:6px;flex:1}
+.meta-top{display:flex;align-items:baseline;justify-content:space-between;gap:12px}
+.num{font-size:12px;font-weight:600;color:var(--muted)}
+.meta h3{margin:0;font-size:17px;color:var(--ink);letter-spacing:-.01em}
+.meta p{margin:0;color:var(--muted);font-size:14px}
+.tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:4px}
+.tag{font-size:11.5px;padding:3px 8px;border-radius:6px;background:var(--brand-soft);color:var(--brand-deep)}
+.tag.grp{background:var(--brand);color:#fff}
+body[data-pal="black"] .tag{background:#F1F1F1;color:#262626}
+body[data-pal="black"] .tag.grp{background:#0A0A0A;color:#fff}
+.actions{display:flex;gap:8px;margin-top:10px}
+.actions button{font:inherit;font-size:13px;font-weight:500;padding:7px 12px;border-radius:8px;border:1px solid var(--line);background:#fff;color:var(--ink);cursor:pointer}
+.actions button:hover{border-color:var(--brand-tint);background:var(--brand-soft)}
+
+footer{margin-top:40px;padding-top:28px;padding-bottom:48px;color:var(--muted);font-size:13px;border-top:1px solid var(--line)}
+
+/* =========================================================
+   LOGO
+   ========================================================= */
+.lockup{
+  --D:calc(3.2s * var(--spd));
+  display:inline-flex;align-items:center;gap:.45em;line-height:1;white-space:nowrap;
+  font-family:'Sora',Inter,sans-serif;font-weight:700;
+}
+.lockup.stack{flex-direction:column;gap:.4em}
+.lockup .hm{width:1.9em;height:1.9em;flex:none;display:block}
+.lockup.stack .hm{width:2.6em;height:2.6em}
+.iconly{display:inline-block;--D:calc(3.2s * var(--spd))}
+.iconly .hm{display:block}
+
+/* colour slots */
+.v-light{--mb:#6C3845;--mf:#FFFFFF;--ma:#D9C8CC;--wm:#1B1620;--wa:#6C3845;
+  --g1:#3E1E28;--g2:#6C3845;--g3:#B06A80;--sheen:rgba(255,255,255,.55);
+  --hl:#D08FA2;--glow:rgba(208,143,162,.55);--f1:#1B1620;--f2:#6C3845;--f3:#C27F93}
+.v-dark{--mb:#F6EEF0;--mf:#6C3845;--ma:#B97A8A;--wm:#FFFFFF;--wa:#D9C8CC;
+  --g1:#FFFFFF;--g2:#EEDDE2;--g3:#D3B2BC;--sheen:rgba(185,122,138,.45);
+  --hl:#FFD3DF;--glow:rgba(255,160,190,.95);--f1:#FFFFFF;--f2:#E8C9D2;--f3:#B97A8A}
+.v-brand{--mb:#FFFFFF;--mf:#6C3845;--ma:#B97A8A;--wm:#FFFFFF;--wa:#F6EEF0;
+  --g1:#FFFFFF;--g2:#F3E6EA;--g3:#D9BCC5;--sheen:rgba(185,122,138,.45);
+  --hl:#FFD3DF;--glow:rgba(255,170,200,.95);--f1:#FFFFFF;--f2:#F0D6DE;--f3:#C98A9B}
+body[data-pal="black"] .v-light{--mb:#0A0A0A;--ma:#A3A3A3;--wm:#0A0A0A;--wa:#0A0A0A;--g1:#000;--g2:#1F1F1F;--g3:#5A5A5A;--hl:#9C9C9C;--glow:rgba(150,150,150,.5);--f1:#0A0A0A;--f2:#444;--f3:#9A9A9A}
+body[data-pal="black"] .v-dark{--mb:#FFFFFF;--mf:#0A0A0A;--ma:#8A8A8A;--wa:#BDBDBD;--g1:#fff;--g2:#E6E6E6;--g3:#BDBDBD;--hl:#FFFFFF;--glow:rgba(255,255,255,.9);--f1:#fff;--f2:#CFCFCF;--f3:#8A8A8A}
+body[data-pal="black"] .v-brand{--mf:#0A0A0A;--ma:#8A8A8A;--wa:#D4D4D4;--g1:#fff;--g2:#E6E6E6;--g3:#BDBDBD;--hl:#FFFFFF;--glow:rgba(255,255,255,.9);--f1:#fff;--f2:#CFCFCF;--f3:#8A8A8A}
+
+.hm .mb{fill:var(--mb)} .hm .mf{fill:var(--mf)} .hm .ma{fill:var(--ma)}
+.hm .sf{stroke:var(--mf);fill:none}
+.hm .stop1{stop-color:var(--g1)} .hm .stop2{stop-color:var(--g2)} .hm .stop3{stop-color:var(--g3)}
+.hm .sh0{stop-color:var(--sheen);stop-opacity:0} .hm .sh1{stop-color:var(--sheen)}
+.hm .hl0{stop-color:var(--ma)} .hm .hl1{stop-color:var(--ma);stop-opacity:0}
+.hm *{transform-box:fill-box;transform-origin:center}
+.x-shade,.x-sheen,.x-halo,.x-ripple,.x-trace,.trav{opacity:0}
+.x-trace{stroke:var(--ma);fill:none;stroke-dasharray:1;stroke-dashoffset:1}
+.x-ripple{fill:none;stroke:var(--ma)}
+
+/* ---- Icon: shades ---- */
+.a-shade .x-shade{opacity:1;animation:spin calc(var(--D)*2.6) linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+
+.a-sheen .x-sheen{opacity:1;animation:sheen var(--D) cubic-bezier(.45,0,.25,1) infinite}
+@keyframes sheen{0%{transform:translateX(-34px)}55%,100%{transform:translateX(62px)}}
+
+.a-glow .x-halo{animation:halo var(--D) ease-in-out infinite}
+@keyframes halo{0%,100%{opacity:.15;transform:scale(.65)}50%{opacity:.95;transform:scale(1.15)}}
+.a-glow .core{animation:breathe var(--D) ease-in-out infinite}
+@keyframes breathe{0%,100%{transform:scale(1)}50%{transform:scale(1.18)}}
+.a-glow .corner{animation:twinkle var(--D) ease-in-out infinite;animation-delay:calc(var(--k)*var(--D)*.25)}
+@keyframes twinkle{0%,100%{opacity:1}50%{opacity:.5}}
+
+.a-ripple .x-ripple{animation:ripple var(--D) ease-out infinite}
+@keyframes ripple{0%{opacity:.95;transform:scale(1);stroke-width:1}55%,100%{opacity:0;transform:scale(3.8);stroke-width:.3}}
+
+.a-trace .x-trace{animation:trace var(--D) ease-in-out infinite}
+@keyframes trace{0%{opacity:1;stroke-dashoffset:1}50%{opacity:1;stroke-dashoffset:0}78%,100%{opacity:0;stroke-dashoffset:0}}
+
+/* ---- Icon: centre-dot copies travelling to the corner dots ---- */
+/* Straight burst */
+.m-burst .trav{animation:burst var(--D) cubic-bezier(.55,0,.3,1) infinite}
+@keyframes burst{
+  0%{opacity:0;transform:translate(0,0)}
+  6%{opacity:1}
+  42%{opacity:1;transform:translate(var(--tx),var(--ty))}
+  58%,100%{opacity:0;transform:translate(var(--tx),var(--ty))}
+}
+.m-burst .corner{animation:hit var(--D) ease-out infinite}
+@keyframes hit{0%,37%{transform:scale(1)}45%{transform:scale(1.42)}62%,100%{transform:scale(1)}}
+.m-burst .core{animation:launch var(--D) ease-out infinite}
+@keyframes launch{0%{transform:scale(1.28)}12%{transform:scale(.9)}24%,88%{transform:scale(1)}100%{transform:scale(1.28)}}
+
+/* Along the H strokes (bar first, then up / down the legs) */
+.m-path .trav{animation:hpath var(--D) cubic-bezier(.5,0,.4,1) infinite}
+@keyframes hpath{
+  0%{opacity:0;transform:translate(0,0)}
+  5%{opacity:1}
+  27%{transform:translate(var(--tx),0)}
+  50%{opacity:1;transform:translate(var(--tx),var(--ty))}
+  64%,100%{opacity:0;transform:translate(var(--tx),var(--ty))}
+}
+.m-path .corner{animation:hit2 var(--D) ease-out infinite}
+@keyframes hit2{0%,46%{transform:scale(1)}54%{transform:scale(1.42)}70%,100%{transform:scale(1)}}
+.m-path .core{animation:launch var(--D) ease-out infinite}
+
+/* Out and back */
+.m-loop .trav{animation:loop var(--D) cubic-bezier(.6,0,.4,1) infinite}
+@keyframes loop{
+  0%{opacity:1;transform:translate(0,0)}
+  36%,50%{opacity:1;transform:translate(var(--tx),var(--ty))}
+  86%,100%{opacity:1;transform:translate(0,0)}
+}
+.m-loop .corner{animation:hitL var(--D) ease-out infinite}
+@keyframes hitL{0%,32%{transform:scale(1)}41%{transform:scale(1.42)}56%,100%{transform:scale(1)}}
+.m-loop .core{animation:recv var(--D) ease-out infinite}
+@keyframes recv{0%,82%{transform:scale(1)}91%{transform:scale(1.3)}100%{transform:scale(1)}}
+
+/* Clockwise relay: same burst, one dot after another */
+.m-relay .trav{animation:burst var(--D) cubic-bezier(.55,0,.3,1) infinite;animation-delay:calc(var(--k)*var(--D)*.14)}
+.m-relay .corner{animation:hit var(--D) ease-out infinite;animation-delay:calc(var(--k)*var(--D)*.14)}
+.m-relay .core{animation:relayCore calc(var(--D)*.14*4) ease-out infinite}
+@keyframes relayCore{0%{transform:scale(1.2)}25%,100%{transform:scale(1)}}
+
+/* ---- Text: moving light & shades ---- */
+.wm{position:relative;display:inline-block;letter-spacing:-.02em}
+.wm .ch{--c:var(--wm);color:var(--c)}
+.wm .ch.ai{--c:var(--wa)}
+.wm::after{
+  content:attr(data-text);position:absolute;left:0;top:0;white-space:nowrap;pointer-events:none;
+  color:var(--hl);text-shadow:0 0 .3em var(--glow),0 0 .08em var(--glow);opacity:0;
+  -webkit-mask-repeat:no-repeat;mask-repeat:no-repeat;
+}
+/* Sweep: a light band crosses the wordmark (starts a beat after the icon sheen) */
+.t-sweep .wm::after{
+  opacity:1;
+  -webkit-mask-image:linear-gradient(100deg,transparent 0 41%,#000 50%,transparent 59% 100%);
+          mask-image:linear-gradient(100deg,transparent 0 41%,#000 50%,transparent 59% 100%);
+  -webkit-mask-size:300% 100%;mask-size:300% 100%;
+  animation:sweep var(--D) cubic-bezier(.45,0,.25,1) infinite;animation-delay:calc(var(--D)*.16);
+  -webkit-mask-position:100% 0;mask-position:100% 0;
+}
+@keyframes sweep{0%{-webkit-mask-position:100% 0;mask-position:100% 0}62%,100%{-webkit-mask-position:0 0;mask-position:0 0}}
+/* Spotlight: a soft round light drifts back and forth */
+.t-spot .wm::after{
+  opacity:1;
+  -webkit-mask-image:radial-gradient(closest-side,#000 15%,transparent);
+          mask-image:radial-gradient(closest-side,#000 15%,transparent);
+  -webkit-mask-size:3.2em 3.2em;mask-size:3.2em 3.2em;
+  animation:spot calc(var(--D)*1.1) ease-in-out infinite alternate;
+}
+@keyframes spot{0%{-webkit-mask-position:-1.2em 50%;mask-position:-1.2em 50%}100%{-webkit-mask-position:calc(100% + 1.2em) 50%;mask-position:calc(100% + 1.2em) 50%}}
+/* Letter wave: each letter catches the light in turn */
+.t-wave .wm .ch{display:inline-block;animation:wave var(--D) ease-in-out infinite;animation-delay:calc(var(--i)*var(--D)*.032)}
+@keyframes wave{0%,34%,100%{color:var(--c);text-shadow:none;transform:none}14%{color:var(--hl);text-shadow:0 0 .35em var(--glow);transform:translateY(-.07em)}}
+/* Shade flow: brand shades run through the letters */
+.t-flow .wm{
+  background:linear-gradient(90deg,var(--f1) 0%,var(--f2) 25%,var(--f3) 50%,var(--f2) 75%,var(--f1) 100%) 0 0/200% 100%;
+  -webkit-background-clip:text;background-clip:text;animation:flow calc(var(--D)*1.6) linear infinite;
+}
+.t-flow .wm .ch{color:transparent}
+@keyframes flow{to{background-position:-200% 0}}
+
+body.paused .lockup *,body.paused .lockup *::after,body.paused .iconly *{animation-play-state:paused!important}
+
+@media (max-width:860px){
+  .play{grid-template-columns:1fr}
+  .controls{border-left:0;border-top:1px solid var(--line)}
+  .stage{min-height:240px}
+}
+@media (max-width:520px){
+  .wrap{padding:0 16px}
+  .grid{grid-template-columns:1fr}
+  .hero .lockup{font-size:24px}
+  .swatches .lockup{font-size:13px}
+}
+@media (max-width:400px){
+  .hero .lockup{font-size:21px}
+  .swatches{grid-template-columns:1fr}
+}
+</style>
+</head>
+<body data-pal="brand">
+<header class="top wrap">
+  <span class="eyebrow">Internal · not linked from the site</span>
+  <h1>Animated H logo · v1</h1>
+  <p class="lead">Motion options for the final Neural H logo from <a href="final-logo-v1.html">final-logo-v1</a>. Two families: <b>shades</b> moving across the H tile and the HRConnect.AI wordmark, and <b>centre-dot</b> motion, where four copies of the AI dot travel out to the corner dots of the H and the loop repeats. Each option pairs icon motion with a moving light on the text. Build your own mix in the playground.</p>
+  <div class="toolbar">
+    <div class="tgroup" role="group" aria-label="Palette">
+      <span>Palette</span>
+      <button class="chip" data-pal="brand" aria-pressed="true">Plum</button>
+      <button class="chip" data-pal="black" aria-pressed="false">Black</button>
+    </div>
+    <div class="tgroup" role="group" aria-label="Speed">
+      <span>Speed</span>
+      <button class="chip" data-spd="1.5" aria-pressed="false">Slow</button>
+      <button class="chip" data-spd="1" aria-pressed="true">Normal</button>
+      <button class="chip" data-spd="0.65" aria-pressed="false">Fast</button>
+    </div>
+    <div class="tgroup">
+      <button class="chip" id="pause" aria-pressed="false">Pause</button>
+    </div>
+  </div>
+</header>
+
+<main class="wrap">
+  <h2 class="sec" id="playground">Playground</h2>
+  <p class="sec-lead">Pick any mix of icon shades, dot motion and text light. The class list below is what a developer would put on the logo.</p>
+  <section class="play" aria-label="Animation playground">
+    <div class="stage bg-light" id="stage"></div>
+    <form class="controls" id="ctl">
+      <fieldset><legend>Icon shades</legend><div class="opts">
+        <label><input type="checkbox" name="shade" value="a-sheen"><span>Sheen</span></label>
+        <label><input type="checkbox" name="shade" value="a-shade"><span>Plum shades</span></label>
+        <label><input type="checkbox" name="shade" value="a-glow"><span>Core glow</span></label>
+        <label><input type="checkbox" name="shade" value="a-ripple"><span>Ripple</span></label>
+        <label><input type="checkbox" name="shade" value="a-trace"><span>Line trace</span></label>
+      </div></fieldset>
+      <fieldset><legend>Centre-dot motion</legend><div class="opts">
+        <label><input type="radio" name="motion" value=""><span>None</span></label>
+        <label><input type="radio" name="motion" value="m-burst" checked><span>Straight burst</span></label>
+        <label><input type="radio" name="motion" value="m-path"><span>Along the H</span></label>
+        <label><input type="radio" name="motion" value="m-loop"><span>Out &amp; back</span></label>
+        <label><input type="radio" name="motion" value="m-relay"><span>Clockwise relay</span></label>
+      </div></fieldset>
+      <fieldset><legend>Text light</legend><div class="opts">
+        <label><input type="radio" name="text" value=""><span>None</span></label>
+        <label><input type="radio" name="text" value="t-sweep" checked><span>Sweep</span></label>
+        <label><input type="radio" name="text" value="t-spot"><span>Spotlight</span></label>
+        <label><input type="radio" name="text" value="t-wave"><span>Letter wave</span></label>
+        <label><input type="checkbox" name="flow" value="t-flow"><span>+ Shade flow</span></label>
+      </div></fieldset>
+      <fieldset><legend>Background &amp; layout</legend><div class="opts">
+        <label><input type="radio" name="bg" value="light" checked><span>Light</span></label>
+        <label><input type="radio" name="bg" value="dark"><span>Dark</span></label>
+        <label><input type="radio" name="bg" value="brand"><span>Plum</span></label>
+        <label><input type="checkbox" name="stack" value="1"><span>Stacked</span></label>
+      </div></fieldset>
+      <div class="classes" id="cls"></div>
+    </form>
+  </section>
+
+  <h2 class="sec">Options</h2>
+  <p class="sec-lead">Nine ready-made pairings. Each one is shown on light, dark and plum, plus as an app icon on its own. Use “Open in playground” to tweak one.</p>
+  <div class="grid" id="grid"></div>
+</main>
+
+<footer class="wrap">Internal design reference. This page is blocked in robots.txt, marked noindex, and nothing on the site links to it.</footer>
+
+<script>
+let uid = 0;
+// Final logo: Neural H (from final-logo-v1), set in Sora 700 as HRConnect.AI.
+const CORNERS = [[14, 13], [34, 13], [34, 35], [14, 35]]; // clockwise from top-left
+function mark() {
+  const n = ++uid;
+  const trace = CORNERS.map(([x, y]) => `<path class="x-trace" pathLength="1" d="M24 24H${x}V${y}" stroke-width="2.4" stroke-linecap="round"/>`).join('');
+  const corners = CORNERS.map(([x, y], k) => `<circle class="mf corner" style="--k:${k}" cx="${x}" cy="${y}" r="3.4"/>`).join('');
+  const travs = CORNERS.map(([x, y], k) => `<circle class="ma trav" style="--k:${k};--tx:${x - 24}px;--ty:${y - 24}px" cx="24" cy="24" r="3.4"/>`).join('');
+  return `<svg class="hm" viewBox="0 0 48 48" aria-hidden="true">
+  <defs>
+    <clipPath id="c${n}"><rect width="48" height="48" rx="13"/></clipPath>
+    <linearGradient id="g${n}" gradientUnits="userSpaceOnUse" x1="-24" y1="-24" x2="72" y2="72">
+      <stop offset="0" class="stop1"/><stop offset=".3" class="stop2"/><stop offset=".5" class="stop3"/><stop offset=".7" class="stop2"/><stop offset="1" class="stop1"/>
+    </linearGradient>
+    <linearGradient id="s${n}" x1="0" y1="0" x2="1" y2="0"><stop offset="0" class="sh0"/><stop offset=".5" class="sh1"/><stop offset="1" class="sh0"/></linearGradient>
+    <radialGradient id="h${n}"><stop offset="0" class="hl0" stop-opacity=".9"/><stop offset="1" class="hl1"/></radialGradient>
+  </defs>
+  <rect class="mb" width="48" height="48" rx="13"/>
+  <g clip-path="url(#c${n})"><g class="x-shade"><rect x="-24" y="-24" width="96" height="96" fill="url(#g${n})"/></g></g>
+  <path class="sf" d="M14 13V35M34 13V35M14 24H34" stroke-width="2.4" stroke-linecap="round"/>
+  ${trace}
+  <circle class="x-halo" cx="24" cy="24" r="10" fill="url(#h${n})"/>
+  <circle class="x-ripple" cx="24" cy="24" r="4.4" stroke-width="1"/>
+  ${corners}
+  ${travs}
+  <circle class="ma core" cx="24" cy="24" r="4.4"/>
+  <g clip-path="url(#c${n})"><g class="x-sheen"><path d="M2 -6H16L4 54H-10Z" fill="url(#s${n})"/></g></g>
+</svg>`;
+}
+function wordmark() {
+  let i = 0;
+  const ch = (s, ai) => [...s].map(c => `<span class="ch${ai ? ' ai' : ''}" style="--i:${i++}">${c}</span>`).join('');
+  return `<span class="wm" data-text="HRConnect.AI" aria-label="HRConnect.AI">${ch('HRConnect')}${ch('.AI', true)}</span>`;
+}
+const lockup = (fx, v, stack) => `<span class="lockup v-${v} ${fx}${stack ? ' stack' : ''}">${mark()}${wordmark()}</span>`;
+const iconly = (fx, px) => `<div><span class="iconly v-light ${fx}">${mark().replace('<svg', `<svg width="${px}" height="${px}"`)}</span><small>${px}</small></div>`;
+
+const PRESETS = [
+  { name: 'Silk Sheen', group: 'Shades', fx: 'a-sheen t-sweep',
+    note: 'A soft band of light glides across the H tile, then carries on through HRConnect.AI. The quietest option, good for a site header.' },
+  { name: 'Plum Shades', group: 'Shades', fx: 'a-shade t-flow',
+    note: 'Deep and light plum shades turn slowly inside the tile while the same shades flow through the wordmark.' },
+  { name: 'Pulse Core', group: 'Shades', fx: 'a-glow t-spot',
+    note: 'The AI dot breathes with a soft halo, the corner dots twinkle in turn, and a spotlight drifts back and forth over the text.' },
+  { name: 'Neural Burst', group: 'Centre dots', fx: 'm-burst t-sweep',
+    note: 'Four copies of the centre dot shoot straight out to the four corner dots, which pulse as they land. Then it repeats.' },
+  { name: 'Circuit Trace', group: 'Centre dots', fx: 'm-path a-trace t-wave',
+    note: 'The four copies run along the H itself, across the bar, then up and down the legs, lighting the line behind them. The letters catch the light in a wave.' },
+  { name: 'Ripple Burst', group: 'Centre dots', fx: 'a-ripple m-burst t-spot',
+    note: 'A ring ripples out of the AI dot as the four copies fly to the corners. Feels like a signal going out to the team.' },
+  { name: 'Signal Loop', group: 'Centre dots', fx: 'm-loop a-glow t-sweep',
+    note: 'The dots travel out to the corners and come back to the centre, like a request sent and answered.' },
+  { name: 'Clockwise Relay', group: 'Centre dots', fx: 'm-relay t-wave',
+    note: 'The copies leave one after another, clockwise from top-left, so the corners light up in turn.' },
+  { name: 'Full Brand', group: 'Combined', fx: 'a-shade a-sheen m-path a-trace t-flow t-sweep',
+    note: 'Everything together: turning shades, sheen, dots along the H and a light over shaded text. Best for a splash screen or video intro.' }
+];
+
+document.getElementById('grid').innerHTML = PRESETS.map((p, i) => `
+  <article class="card">
+    <div class="hero">${lockup(p.fx, 'light')}</div>
+    <div class="swatches">
+      <div class="sw-dark">${lockup(p.fx, 'dark')}</div>
+      <div class="sw-brand">${lockup(p.fx, 'brand', true)}</div>
+    </div>
+    <div class="sizes">${iconly(p.fx, 64)}${iconly(p.fx, 40)}${iconly(p.fx, 24)}</div>
+    <div class="meta">
+      <div class="meta-top"><h3>${p.name}</h3><span class="num">${String(i + 1).padStart(2, '0')}</span></div>
+      <p>${p.note}</p>
+      <div class="tags"><span class="tag grp">${p.group}</span>${p.fx.split(' ').map(c => `<span class="tag">${c}</span>`).join('')}</div>
+      <div class="actions"><button type="button" data-preset="${i}">Open in playground</button></div>
+    </div>
+  </article>`).join('');
+
+// ---------- Playground ----------
+const ctl = document.getElementById('ctl');
+const stage = document.getElementById('stage');
+function renderPlay() {
+  const f = new FormData(ctl);
+  const fx = [...f.getAll('shade'), f.get('motion'), f.get('text'), f.get('flow')].filter(Boolean).join(' ');
+  const bg = f.get('bg');
+  stage.className = 'stage bg-' + bg;
+  stage.innerHTML = lockup(fx, bg, !!f.get('stack'));
+  document.getElementById('cls').innerHTML = `<b>classes:</b> lockup v-${bg} ${fx || '(none)'}`;
+}
+ctl.addEventListener('change', renderPlay);
+document.getElementById('grid').addEventListener('click', e => {
+  const b = e.target.closest('[data-preset]');
+  if (!b) return;
+  const fx = PRESETS[+b.dataset.preset].fx.split(' ');
+  ctl.querySelectorAll('input').forEach(inp => {
+    if (inp.name === 'bg' || inp.name === 'stack') return;
+    inp.checked = inp.value ? fx.includes(inp.value) : !fx.some(c => ctl.querySelector(`input[name="${inp.name}"][value="${c}"]`));
+  });
+  renderPlay();
+  document.getElementById('playground').scrollIntoView({ behavior: 'smooth' });
+});
+renderPlay();
+
+// ---------- Toolbar ----------
+document.querySelectorAll('[data-pal]').forEach(b => b.addEventListener('click', () => {
+  document.body.dataset.pal = b.dataset.pal;
+  document.querySelectorAll('button[data-pal]').forEach(x => x.setAttribute('aria-pressed', x === b));
+}));
+document.querySelectorAll('[data-spd]').forEach(b => b.addEventListener('click', () => {
+  document.documentElement.style.setProperty('--spd', b.dataset.spd);
+  document.querySelectorAll('[data-spd]').forEach(x => x.setAttribute('aria-pressed', x === b));
+}));
+const pauseBtn = document.getElementById('pause');
+function setPaused(p) { document.body.classList.toggle('paused', p); pauseBtn.setAttribute('aria-pressed', p); pauseBtn.textContent = p ? 'Play' : 'Pause'; }
+pauseBtn.addEventListener('click', () => setPaused(!document.body.classList.contains('paused')));
+if (matchMedia('(prefers-reduced-motion: reduce)').matches) setPaused(true);
+</script>
+</body>
+</html>
